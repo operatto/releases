@@ -1,0 +1,13 @@
+{
+  "app": "workspace-os",
+  "applicationId": "dev.workspaceos",
+  "versionName": "0.2.14",
+  "versionCode": 7,
+  "tag": "workspace-os-v0.2.14",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.14/workspace-os-0.2.14.apk",
+  "sha256": "c6b01161aed8421342a76dca89ed755775f020608f582c7f2520cbae54ebb69e",
+  "bytes": 2549464,
+  "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
+  "publishedAt": "2026-12-04T18:19:39Z",
+  "notes": "In-app auto-updater via operatto/releases, separate mobile-workspace.keystore signing, and Vault keystore sync helper."
+}
