@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.9",
-  "versionCode": 8,
-  "tag": "operatto-android-v0.2.9",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.9/operatto-0.2.9.apk",
-  "sha256": "9fa0d351eda90c0db76efa4049d629296eba86a806e2d35240003a6323d95328",
-  "bytes": 3902580,
+  "versionName": "0.2.10",
+  "versionCode": 9,
+  "tag": "operatto-android-v0.2.10",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.10/operatto-0.2.10.apk",
+  "sha256": "314e46261451b22035eceb5a350a9838e4cf1914dad8873cbfd4e18a35624c30",
+  "bytes": 3902756,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-05T14:04:28Z",
-  "notes": "Allow 30 min startup timeout during initial working-node core sync and show live sync/boot progress on setup."
+  "publishedAt": "2026-12-05T14:32:55Z",
+  "notes": "Run Operatto Cloud bundle updates in the background while the current node keeps serving (no startup blocking or update interruption), plus fast-path Workspace OS background updates."
 }
