@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.13",
-  "versionCode": 12,
-  "tag": "operatto-android-v0.2.13",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.13/operatto-0.2.13.apk",
-  "sha256": "2e49862120f9edf35c9abbc4d8e9051cf93cf8d6799fa3cba6d0f7e83c51cac4",
-  "bytes": 3922124,
+  "versionName": "0.2.14",
+  "versionCode": 13,
+  "tag": "operatto-android-v0.2.14",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.14/operatto-0.2.14.apk",
+  "sha256": "bcfdc9a15fc9d0050de86004485c769eb5ec6cb88670706f5006b11a4b7c1e9e",
+  "bytes": 3924776,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-06T15:05:20Z",
-  "notes": "Attach & paste screenshots, images, and files directly into terminal sessions (paperclip quick-attach sheet with 1-tap recent screenshots, clipboard image/text paste, photo/file picker, drag-and-drop, Android Share target, and Files → Send path to terminal)."
+  "publishedAt": "2026-12-06T15:19:12Z",
+  "notes": "Add manual Check for updates button in Settings → About, shorten automatic update check interval to 15 minutes, plus terminal screenshot/image/file attach & paste."
 }
