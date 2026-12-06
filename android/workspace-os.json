@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.16",
-  "versionCode": 9,
-  "tag": "workspace-os-v0.2.16",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.16/workspace-os-0.2.16.apk",
-  "sha256": "1473fe0d66e6b5b0052133c41a0af86b1b5a04ab7d73a9dc9bab8acd16b6ec63",
-  "bytes": 2554064,
+  "versionName": "0.2.17",
+  "versionCode": 10,
+  "tag": "workspace-os-v0.2.17",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.17/workspace-os-0.2.17.apk",
+  "sha256": "a985842625880082938e3537e82912cf1cfc3286f3447f825fcdd780bbde4b8f",
+  "bytes": 2554340,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-05T14:30:30Z",
-  "notes": "Fast-path background APK updates (skip unchanged apt/npm), never interrupt running apps on carried-overlay sync, and remove empty *.usr-is-merged directories."
+  "publishedAt": "2026-12-06T02:52:26Z",
+  "notes": "Fix proot .l2s ELOOP on background updates, clear stale update notifications on completion, and show dynamic app version/build/commit in Settings -> About."
 }
