@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.17",
-  "versionCode": 10,
-  "tag": "workspace-os-v0.2.17",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.17/workspace-os-0.2.17.apk",
-  "sha256": "a985842625880082938e3537e82912cf1cfc3286f3447f825fcdd780bbde4b8f",
-  "bytes": 2554340,
+  "versionName": "0.2.18",
+  "versionCode": 11,
+  "tag": "workspace-os-v0.2.18",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.18/workspace-os-0.2.18.apk",
+  "sha256": "ed9ebb3aeb77867f1164bbf74c54b37f3b309d5abe8b77060abb18f69455ef5f",
+  "bytes": 2568988,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-06T02:52:26Z",
-  "notes": "Fix proot .l2s ELOOP on background updates, clear stale update notifications on completion, and show dynamic app version/build/commit in Settings -> About."
+  "publishedAt": "2026-12-06T15:03:36Z",
+  "notes": "Attach & paste screenshots, images, and files directly into terminal sessions (paperclip quick-attach sheet with 1-tap recent screenshots, clipboard image/text paste, photo/file picker, drag-and-drop, Android Share target, and Files → Send path to terminal)."
 }
