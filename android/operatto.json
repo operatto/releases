@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.14",
-  "versionCode": 13,
-  "tag": "operatto-android-v0.2.14",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.14/operatto-0.2.14.apk",
-  "sha256": "bcfdc9a15fc9d0050de86004485c769eb5ec6cb88670706f5006b11a4b7c1e9e",
-  "bytes": 3924776,
+  "versionName": "0.2.15",
+  "versionCode": 14,
+  "tag": "operatto-android-v0.2.15",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.15/operatto-0.2.15.apk",
+  "sha256": "1948dfadc2c98d4b8176452d0e9f4b4a8aaa402681f98eddfd17c3296535a44a",
+  "bytes": 3924052,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-06T15:19:12Z",
-  "notes": "Add manual Check for updates button in Settings → About, shorten automatic update check interval to 15 minutes, plus terminal screenshot/image/file attach & paste."
+  "publishedAt": "2026-12-06T16:50:10Z",
+  "notes": "Trigger Android MediaScannerConnection via /api/media-scan so Samsung My Files automatically indexes APKs and files written to /mnt/android/, plus Settings → About Check for updates button and terminal image/file attach & paste."
 }
