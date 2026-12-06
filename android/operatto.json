@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.11",
-  "versionCode": 10,
-  "tag": "operatto-android-v0.2.11",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.11/operatto-0.2.11.apk",
-  "sha256": "7ed7cc3c9fd586f926acbd7e69949e5a5d7ea7835557a67abee1e8de822474f7",
-  "bytes": 3904128,
+  "versionName": "0.2.12",
+  "versionCode": 11,
+  "tag": "operatto-android-v0.2.12",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.12/operatto-0.2.12.apk",
+  "sha256": "9be2d59fd5b27f977ff85476160d3ca475f2dc0c4243d60b57d2ae2352bc5412",
+  "bytes": 3902860,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-05T15:48:40Z",
-  "notes": "Move Operatto node home from /home/operatto to /var/lib/operatto (keeps /root at 0700 and removes /home), with automatic zero-data-loss migration for existing installs."
+  "publishedAt": "2026-12-06T02:54:36Z",
+  "notes": "Includes Workspace OS 0.2.17 fix for proot .l2s ELOOP on background updates and dynamic app version/build/commit in Settings -> About."
 }
