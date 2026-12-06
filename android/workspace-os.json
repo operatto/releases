@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.19",
-  "versionCode": 12,
-  "tag": "workspace-os-v0.2.19",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.19/workspace-os-0.2.19.apk",
-  "sha256": "762463841e98b1d912e6267cbd401309be470f0867bc045f1c3e9ac7b733f4ab",
-  "bytes": 2572180,
+  "versionName": "0.2.20",
+  "versionCode": 13,
+  "tag": "workspace-os-v0.2.20",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.20/workspace-os-0.2.20.apk",
+  "sha256": "bdb5028b802879da9c65b9c2dbe39ffb58b9a0d4f2ef425b121c1f2d0350a8b7",
+  "bytes": 2569336,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-06T15:16:53Z",
-  "notes": "Add manual Check for updates button in Settings → About, shorten automatic update check interval to 15 minutes, plus terminal screenshot/image/file attach & paste."
+  "publishedAt": "2026-12-06T16:47:01Z",
+  "notes": "Trigger Android MediaScannerConnection via /api/media-scan so Samsung My Files automatically indexes APKs and files written to /mnt/android/, plus Settings → About Check for updates button and terminal image/file attach & paste."
 }
