@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.17",
-  "versionCode": 16,
-  "tag": "operatto-android-v0.2.17",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.17/operatto-0.2.17.apk",
-  "sha256": "d794ec628b94dcbda22ea8a461d4421de0648039255c2f7c9011a7e903541214",
-  "bytes": 3931804,
+  "versionName": "0.2.18",
+  "versionCode": 17,
+  "tag": "operatto-android-v0.2.18",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.18/operatto-0.2.18.apk",
+  "sha256": "d850102f504ee3766567053e8726cc98793c467a3e615f6cba025a1829e97d18",
+  "bytes": 3932156,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-07T11:03:15Z",
-  "notes": "Auto-repair broken PRoot Postgres timezone links & stale postmaster.pid after home migration, open Harness providers (#/ops/providers?pt=harness) instead of Models, and report ready harnesses to Operatto Cloud."
+  "publishedAt": "2026-12-07T15:29:49Z",
+  "notes": "Automatically upgrade legacy OpenCode 1.x (opencode-ai) to Operatto's pinned @opencode/cli 2.x in the background after APK update (non-blocking, preserves existing sign-ins, triggers harness recheck automatically)."
 }
