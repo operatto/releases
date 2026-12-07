@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.20",
-  "versionCode": 13,
-  "tag": "workspace-os-v0.2.20",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.20/workspace-os-0.2.20.apk",
-  "sha256": "bdb5028b802879da9c65b9c2dbe39ffb58b9a0d4f2ef425b121c1f2d0350a8b7",
-  "bytes": 2569336,
+  "versionName": "0.2.21",
+  "versionCode": 14,
+  "tag": "workspace-os-v0.2.21",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.21/workspace-os-0.2.21.apk",
+  "sha256": "1c66984dc065a1726e2d4ae9abcfd659e77c334ddd0d63eb46d45fa9a71adb77",
+  "bytes": 2578972,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-06T16:47:01Z",
-  "notes": "Trigger Android MediaScannerConnection via /api/media-scan so Samsung My Files automatically indexes APKs and files written to /mnt/android/, plus Settings → About Check for updates button and terminal image/file attach & paste."
+  "publishedAt": "2026-12-07T03:55:42Z",
+  "notes": "Add removable staged attachment tray (preview & × remove before inserting), saved attachments list with delete/clear-all, compact quick-action buttons that fit the viewport without overflow, and automatic WebView reload after background updates."
 }
