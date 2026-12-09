@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.19",
-  "versionCode": 18,
-  "tag": "operatto-android-v0.2.19",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.19/operatto-0.2.19.apk",
-  "sha256": "862e233c35aaeeb2b488fd7dcacc3f0ffff97495c0963d518109d4ac8a403713",
-  "bytes": 3940340,
+  "versionName": "0.2.20",
+  "versionCode": 19,
+  "tag": "operatto-android-v0.2.20",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.20/operatto-0.2.20.apk",
+  "sha256": "bb34150e0a3f2055be96dee460926aed78508a31a78a17a53ce7ca3a8273e319",
+  "bytes": 3939960,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-09T13:19:01Z",
-  "notes": "Embedded Operatto theme for Workspace (light/dark palette, Operatto header & back navigation, synced Android status bars) and hide Test org / Compute Provider pills from Apps."
+  "publishedAt": "2026-12-09T20:53:08Z",
+  "notes": "Seed official github.com SSH host keys in known_hosts so the phone worker node never fails repository clones with Host key verification failed."
 }
