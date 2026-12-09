@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.18",
-  "versionCode": 17,
-  "tag": "operatto-android-v0.2.18",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.18/operatto-0.2.18.apk",
-  "sha256": "d850102f504ee3766567053e8726cc98793c467a3e615f6cba025a1829e97d18",
-  "bytes": 3932156,
+  "versionName": "0.2.19",
+  "versionCode": 18,
+  "tag": "operatto-android-v0.2.19",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.19/operatto-0.2.19.apk",
+  "sha256": "862e233c35aaeeb2b488fd7dcacc3f0ffff97495c0963d518109d4ac8a403713",
+  "bytes": 3940340,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-07T15:29:49Z",
-  "notes": "Automatically upgrade legacy OpenCode 1.x (opencode-ai) to Operatto's pinned @opencode/cli 2.x in the background after APK update (non-blocking, preserves existing sign-ins, triggers harness recheck automatically)."
+  "publishedAt": "2026-12-09T13:19:01Z",
+  "notes": "Embedded Operatto theme for Workspace (light/dark palette, Operatto header & back navigation, synced Android status bars) and hide Test org / Compute Provider pills from Apps."
 }
