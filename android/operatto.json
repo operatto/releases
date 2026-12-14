@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.20",
-  "versionCode": 19,
-  "tag": "operatto-android-v0.2.20",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.20/operatto-0.2.20.apk",
-  "sha256": "bb34150e0a3f2055be96dee460926aed78508a31a78a17a53ce7ca3a8273e319",
-  "bytes": 3939960,
+  "versionName": "0.2.21",
+  "versionCode": 20,
+  "tag": "operatto-android-v0.2.21",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.21/operatto-0.2.21.apk",
+  "sha256": "9fb2d390ab1a0a6070363398dc4cce1502c5203f1fa549a94ee0e9463e6843e4",
+  "bytes": 3956932,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-09T20:53:08Z",
-  "notes": "Seed official github.com SSH host keys in known_hosts so the phone worker node never fails repository clones with Host key verification failed."
+  "publishedAt": "2026-12-14T00:23:30Z",
+  "notes": "Per-input phone notifications with direct deep-links to answer each item, plus native pull-to-refresh gesture."
 }
