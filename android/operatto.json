@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.21",
-  "versionCode": 20,
-  "tag": "operatto-android-v0.2.21",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.21/operatto-0.2.21.apk",
-  "sha256": "9fb2d390ab1a0a6070363398dc4cce1502c5203f1fa549a94ee0e9463e6843e4",
-  "bytes": 3956932,
+  "versionName": "0.2.22",
+  "versionCode": 21,
+  "tag": "operatto-android-v0.2.22",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.22/operatto-0.2.22.apk",
+  "sha256": "bd8c3a38a6e25c21cc8261bd25af3de9e8e94b83f21715167de72e951eddb443",
+  "bytes": 3956280,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-14T00:23:30Z",
-  "notes": "Per-input phone notifications with direct deep-links to answer each item, plus native pull-to-refresh gesture."
+  "publishedAt": "2026-12-15T05:20:23Z",
+  "notes": "Periodically auto-sync phone node bundle with Operatto Cloud every 15 minutes, add forward-only version guard, and use stall-based timeouts for 1 GB mobile bundle downloads."
 }
