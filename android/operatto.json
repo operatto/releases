@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.22",
-  "versionCode": 21,
-  "tag": "operatto-android-v0.2.22",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.22/operatto-0.2.22.apk",
-  "sha256": "bd8c3a38a6e25c21cc8261bd25af3de9e8e94b83f21715167de72e951eddb443",
-  "bytes": 3956280,
+  "versionName": "0.2.23",
+  "versionCode": 22,
+  "tag": "operatto-android-v0.2.23",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.23/operatto-0.2.23.apk",
+  "sha256": "699073f28f94354890d32e9e4b0fcfdcb2b78a9463346f25bc26e4ba3d97b22b",
+  "bytes": 3957792,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-15T05:20:23Z",
-  "notes": "Periodically auto-sync phone node bundle with Operatto Cloud every 15 minutes, add forward-only version guard, and use stall-based timeouts for 1 GB mobile bundle downloads."
+  "publishedAt": "2026-12-16T03:04:20Z",
+  "notes": "Fix .sync.pid race that stalled background phone node updates, switch to atomic .sync.lock with stale recovery, drain old agent hosts on bundle switch, and trigger cloud bundle sync in postSync."
 }
