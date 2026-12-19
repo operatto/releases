@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.23",
-  "versionCode": 16,
-  "tag": "workspace-os-v0.2.23",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.23/workspace-os-0.2.23.apk",
-  "sha256": "9acc22524f4a991310914ad0ec13800fe92089a70035a8a7ffd4c5edb4db66b4",
-  "bytes": 2593568,
+  "versionName": "0.2.24",
+  "versionCode": 17,
+  "tag": "workspace-os-v0.2.24",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.24/workspace-os-0.2.24.apk",
+  "sha256": "f033451ce192549947e95073f315ca2f680ebd1b2cbf74227359759304955f38",
+  "bytes": 2593940,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-14T00:25:01Z",
-  "notes": "Native pull-to-refresh gesture with smart scroll-container guard and extension notification/deep-link hooks."
+  "publishedAt": "2026-12-19T21:20:36Z",
+  "notes": "Fix touch scrolling in Codex and other alternate-screen terminal TUIs (clamp wheel row to transcript area, touch-action: none, smooth scroll step)."
 }
