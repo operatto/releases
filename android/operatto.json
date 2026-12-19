@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.24",
-  "versionCode": 23,
-  "tag": "operatto-android-v0.2.24",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.24/operatto-0.2.24.apk",
-  "sha256": "b9b569c0a71fb6aec6e0993faa09e8dedd51cc9ccdb5a243ca8480229b4355ce",
-  "bytes": 3957556,
+  "versionName": "0.2.25",
+  "versionCode": 24,
+  "tag": "operatto-android-v0.2.25",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.25/operatto-0.2.25.apk",
+  "sha256": "087c6f50c5712926373ab625d613938b175d37f407e37b049e613a93d21dac21",
+  "bytes": 3960244,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-18T13:36:08Z",
-  "notes": "Install Chromium and configure default browser executor policies on phone nodes, plus postSync Chromium setup."
+  "publishedAt": "2026-12-19T21:23:34Z",
+  "notes": "Fix touch scrolling in Codex and other alternate-screen terminal TUIs inside embedded Workspace."
 }
