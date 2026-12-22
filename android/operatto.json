@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.29",
-  "versionCode": 28,
-  "tag": "operatto-android-v0.2.29",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.29/operatto-0.2.29.apk",
-  "sha256": "bd680e4b189edbe9938006d9abf9788b51c8281a3f19dfa879a1387d6aea1827",
-  "bytes": 23115462,
+  "versionName": "0.2.30",
+  "versionCode": 29,
+  "tag": "operatto-android-v0.2.30",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.30/operatto-0.2.30.apk",
+  "sha256": "cf2af9fe8b8c592d257c92383a5ff986aab25b4f9dd2691accc54f87afffeee4",
+  "bytes": 23114878,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-22T20:31:35Z",
-  "notes": "Fix false APK update rollback and realistic mmap+ZRAM memory check for automatic Local LLM startup."
+  "publishedAt": "2026-12-22T21:24:31Z",
+  "notes": "Fix server PTY Pipe ECONNRESET crash on APK update and add -tb 6 prompt-eval batch threads for faster local LLM prefill."
 }
