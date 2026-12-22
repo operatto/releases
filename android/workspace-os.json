@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.25",
-  "versionCode": 18,
-  "tag": "workspace-os-v0.2.25",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.25/workspace-os-0.2.25.apk",
-  "sha256": "4e048a37b0919899cf75ac1dfd9fb7d159c92a6a4d9bc16b9c54eac5d3b19dc9",
-  "bytes": 2607208,
+  "versionName": "0.2.26",
+  "versionCode": 19,
+  "tag": "workspace-os-v0.2.26",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.26/workspace-os-0.2.26.apk",
+  "sha256": "ff92da8d36ee1b53e3ddb336a9f536c1f35a431a4536e0331781f696e31c9e23",
+  "bytes": 21746010,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-21T13:41:19Z",
-  "notes": "Tap-to-open/copy multi-line and OSC 8 terminal links directly into the top LinkBar without opening the keyboard (works in Codex, agy, Claude Code, and plain shells)."
+  "publishedAt": "2026-12-22T17:27:14Z",
+  "notes": "Native Android Vulkan GPU + ARM64 SIMD llama-server host (works in background under KeepAliveService with zero on-phone compile, plus 5x faster ARM SIMD detection in llm-build.sh)."
 }
