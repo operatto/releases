@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.26",
-  "versionCode": 25,
-  "tag": "operatto-android-v0.2.26",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.26/operatto-0.2.26.apk",
-  "sha256": "c55e9af709c84dbd4caccbee94cf3ab93ab9cc6f034d344321421fd2dbac13c1",
-  "bytes": 3971592,
+  "versionName": "0.2.27",
+  "versionCode": 26,
+  "tag": "operatto-android-v0.2.27",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.27/operatto-0.2.27.apk",
+  "sha256": "0007188f1f405dd3cddcfa42f83f9d30e677c87f162ac13014503cb964876151",
+  "bytes": 23112698,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-21T13:43:57Z",
-  "notes": "Tap-to-open/copy multi-line and OSC 8 terminal links directly into the top LinkBar inside embedded Workspace."
+  "publishedAt": "2026-12-22T17:30:00Z",
+  "notes": "Native Android Vulkan GPU + ARM64 SIMD Local LLM host (works in background with screen off) and ARM SIMD build fix."
 }
