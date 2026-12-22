@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.29",
-  "versionCode": 22,
-  "tag": "workspace-os-v0.2.29",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.29/workspace-os-0.2.29.apk",
-  "sha256": "88798d36e4970f8fadb018d921efb96bc6df784790040afe230cdffbcb06e077",
-  "bytes": 21749938,
+  "versionName": "0.2.30",
+  "versionCode": 23,
+  "tag": "workspace-os-v0.2.30",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.30/workspace-os-0.2.30.apk",
+  "sha256": "603da3f0216e88e82d3837c1b94db5992ecb0398516337f3526c7c69199f6f3c",
+  "bytes": 22829343,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-22T21:21:34Z",
-  "notes": "Fix unhandled PTY Pipe ECONNRESET crash on WebSocket reconnect during APK update (which was causing 0.2.27/0.2.28 to roll back to 0.2.26), plus add -tb 6 prompt-eval batch threads for faster OpenCode startup."
+  "publishedAt": "2026-12-22T22:22:31Z",
+  "notes": "Qualcomm Adreno OpenCL GPU acceleration for local LLM (libggml-opencl.so with Adreno A8X kernels), -np 1 single-slot KV cache, OpenCL -> Vulkan -> CPU auto-fallback"
 }
