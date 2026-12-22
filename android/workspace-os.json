@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.30",
-  "versionCode": 23,
-  "tag": "workspace-os-v0.2.30",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.30/workspace-os-0.2.30.apk",
-  "sha256": "603da3f0216e88e82d3837c1b94db5992ecb0398516337f3526c7c69199f6f3c",
-  "bytes": 22829343,
+  "versionName": "0.2.31",
+  "versionCode": 24,
+  "tag": "workspace-os-v0.2.31",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.31/workspace-os-0.2.31.apk",
+  "sha256": "ece39bb05f14cc6fb2e4befb6659da27b3c35181a8e1ee97802ce7beed9e4cf5",
+  "bytes": 26458836,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-22T22:22:31Z",
-  "notes": "Qualcomm Adreno OpenCL GPU acceleration for local LLM (libggml-opencl.so with Adreno A8X kernels), -np 1 single-slot KV cache, OpenCL -> Vulkan -> CPU auto-fallback"
+  "publishedAt": "2026-12-22T23:54:17Z",
+  "notes": "In-process JNI :llm_* workers for Adreno OpenCL GPU, built-in Gemini Nano [NPU] via ML Kit GenAI 1.0.0, -np 2 --kv-unified -fa on (fixes OpenCode slot deadlock), and thinking budget controls (default Off/Fast)"
 }
