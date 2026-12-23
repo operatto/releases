@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.33",
-  "versionCode": 26,
-  "tag": "workspace-os-v0.2.33",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.33/workspace-os-0.2.33.apk",
-  "sha256": "9a6d7c9df00d59e756a82884d5c7595d5ad816af7cd8c2dbd9aa1485229c3d33",
-  "bytes": 26469164,
+  "versionName": "0.2.34",
+  "versionCode": 27,
+  "tag": "workspace-os-v0.2.34",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.34/workspace-os-0.2.34.apk",
+  "sha256": "19a932ef1a6b0e8bf1bc6e8f1c4b9fb571ba55a9c78bc2086a138c51f300cd9e",
+  "bytes": 26468640,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-23T03:16:57Z",
-  "notes": "Native ML Kit GenAI tool calling for Gemini Nano NPU, fix OpenCode model switching while a model is running, guard Qwen 3.5 Gated DeltaNet against Adreno OpenCL NaN"
+  "publishedAt": "2026-12-23T03:46:53Z",
+  "notes": "Auto-stop unused LLM models on switch or RAM pressure, tap-only terminal link bar (removes auto-popup), fix codex --no-daemon stale PID crash"
 }
