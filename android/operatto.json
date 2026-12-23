@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.33",
-  "versionCode": 32,
-  "tag": "operatto-android-v0.2.33",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.33/operatto-0.2.33.apk",
-  "sha256": "a881351a558f4012734f95b9742685aba06e3c4b65a64fe86dd7f2e4f3dbdefa",
-  "bytes": 26845176,
+  "versionName": "0.2.34",
+  "versionCode": 33,
+  "tag": "operatto-android-v0.2.34",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.34/operatto-0.2.34.apk",
+  "sha256": "546c286ec4d150f7f28519170908934d4de20c74613de540c0f007329c484e00",
+  "bytes": 26852256,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-23T02:20:17Z",
-  "notes": "Add open CLI command, fix OpenCode v2 Local LLM provider discovery & auto-repair @opencode/cli PRoot .l2s symlink breakage"
+  "publishedAt": "2026-12-23T03:20:04Z",
+  "notes": "Native ML Kit GenAI tool calling for Gemini Nano NPU, fix OpenCode model switching while a model is running, guard Qwen 3.5 Gated DeltaNet against Adreno OpenCL NaN"
 }
