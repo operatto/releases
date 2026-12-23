@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.32",
-  "versionCode": 31,
-  "tag": "operatto-android-v0.2.32",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.32/operatto-0.2.32.apk",
-  "sha256": "0a635079d37437feabed67b847c395667cf5b6a0ec82bc7f5e4c4e5004c6e742",
-  "bytes": 26842060,
+  "versionName": "0.2.33",
+  "versionCode": 32,
+  "tag": "operatto-android-v0.2.33",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.33/operatto-0.2.33.apk",
+  "sha256": "a881351a558f4012734f95b9742685aba06e3c4b65a64fe86dd7f2e4f3dbdefa",
+  "bytes": 26845176,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-23T00:00:31Z",
-  "notes": "In-process JNI :llm_* workers for Adreno OpenCL GPU, built-in Gemini Nano [NPU] via ML Kit GenAI 1.0.0, -np 2 --kv-unified -fa on (fixes OpenCode slot deadlock), and thinking budget controls (default Off/Fast)"
+  "publishedAt": "2026-12-23T02:20:17Z",
+  "notes": "Add open CLI command, fix OpenCode v2 Local LLM provider discovery & auto-repair @opencode/cli PRoot .l2s symlink breakage"
 }
