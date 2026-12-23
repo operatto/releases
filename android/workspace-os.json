@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.32",
-  "versionCode": 25,
-  "tag": "workspace-os-v0.2.32",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.32/workspace-os-0.2.32.apk",
-  "sha256": "7a8e294cac90cc5c957724838fa23596c5fb834e8e941572f5ea998963aadd8a",
-  "bytes": 26462196,
+  "versionName": "0.2.33",
+  "versionCode": 26,
+  "tag": "workspace-os-v0.2.33",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.33/workspace-os-0.2.33.apk",
+  "sha256": "9a6d7c9df00d59e756a82884d5c7595d5ad816af7cd8c2dbd9aa1485229c3d33",
+  "bytes": 26469164,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-23T02:17:53Z",
-  "notes": "Add open CLI command (opens files in built-in editor, folders in Files, URLs in LinkBar), fix OpenCode v2 Local LLM provider discovery & auto-reload"
+  "publishedAt": "2026-12-23T03:16:57Z",
+  "notes": "Native ML Kit GenAI tool calling for Gemini Nano NPU, fix OpenCode model switching while a model is running, guard Qwen 3.5 Gated DeltaNet against Adreno OpenCL NaN"
 }
