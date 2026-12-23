@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.34",
-  "versionCode": 27,
-  "tag": "workspace-os-v0.2.34",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.34/workspace-os-0.2.34.apk",
-  "sha256": "19a932ef1a6b0e8bf1bc6e8f1c4b9fb571ba55a9c78bc2086a138c51f300cd9e",
-  "bytes": 26468640,
+  "versionName": "0.2.35",
+  "versionCode": 28,
+  "tag": "workspace-os-v0.2.35",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.35/workspace-os-0.2.35.apk",
+  "sha256": "7c05e9cecfbe5de13fe3ecc7c29ffaf115ce6fd6d4adc578bc43802e7d5a2635",
+  "bytes": 26469016,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-23T03:46:53Z",
-  "notes": "Auto-stop unused LLM models on switch or RAM pressure, tap-only terminal link bar (removes auto-popup), fix codex --no-daemon stale PID crash"
+  "publishedAt": "2026-12-23T10:22:54Z",
+  "notes": "Remove stale version from Apps page & duplicate line from About, redesign Local LLM UI with top-right Settings gear and tap tooltips, add 8 verified GPU-compatible GGUF models"
 }
