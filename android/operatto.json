@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.34",
-  "versionCode": 33,
-  "tag": "operatto-android-v0.2.34",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.34/operatto-0.2.34.apk",
-  "sha256": "546c286ec4d150f7f28519170908934d4de20c74613de540c0f007329c484e00",
-  "bytes": 26852256,
+  "versionName": "0.2.35",
+  "versionCode": 34,
+  "tag": "operatto-android-v0.2.35",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.35/operatto-0.2.35.apk",
+  "sha256": "f807257b53c010e3fd66d19dbdfca2d0dfdd811f6894e38c8be91824d276cdb9",
+  "bytes": 26851788,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-23T03:20:04Z",
-  "notes": "Native ML Kit GenAI tool calling for Gemini Nano NPU, fix OpenCode model switching while a model is running, guard Qwen 3.5 Gated DeltaNet against Adreno OpenCL NaN"
+  "publishedAt": "2026-12-23T03:49:53Z",
+  "notes": "Auto-stop unused LLM models on switch or RAM pressure, tap-only terminal link bar (removes auto-popup), fix codex --no-daemon stale PID crash"
 }
