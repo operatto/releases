@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.31",
-  "versionCode": 24,
-  "tag": "workspace-os-v0.2.31",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.31/workspace-os-0.2.31.apk",
-  "sha256": "ece39bb05f14cc6fb2e4befb6659da27b3c35181a8e1ee97802ce7beed9e4cf5",
-  "bytes": 26458836,
+  "versionName": "0.2.32",
+  "versionCode": 25,
+  "tag": "workspace-os-v0.2.32",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.32/workspace-os-0.2.32.apk",
+  "sha256": "7a8e294cac90cc5c957724838fa23596c5fb834e8e941572f5ea998963aadd8a",
+  "bytes": 26462196,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-22T23:54:17Z",
-  "notes": "In-process JNI :llm_* workers for Adreno OpenCL GPU, built-in Gemini Nano [NPU] via ML Kit GenAI 1.0.0, -np 2 --kv-unified -fa on (fixes OpenCode slot deadlock), and thinking budget controls (default Off/Fast)"
+  "publishedAt": "2026-12-23T02:17:53Z",
+  "notes": "Add open CLI command (opens files in built-in editor, folders in Files, URLs in LinkBar), fix OpenCode v2 Local LLM provider discovery & auto-reload"
 }
