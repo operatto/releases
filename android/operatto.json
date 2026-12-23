@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.35",
-  "versionCode": 34,
-  "tag": "operatto-android-v0.2.35",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.35/operatto-0.2.35.apk",
-  "sha256": "f807257b53c010e3fd66d19dbdfca2d0dfdd811f6894e38c8be91824d276cdb9",
-  "bytes": 26851788,
+  "versionName": "0.2.36",
+  "versionCode": 35,
+  "tag": "operatto-android-v0.2.36",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.36/operatto-0.2.36.apk",
+  "sha256": "9e4151d7779dc0059cc65c4ab2f97e2b95240929cf073616760d00664ee651c5",
+  "bytes": 26853572,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-23T03:49:53Z",
-  "notes": "Auto-stop unused LLM models on switch or RAM pressure, tap-only terminal link bar (removes auto-popup), fix codex --no-daemon stale PID crash"
+  "publishedAt": "2026-12-23T10:25:56Z",
+  "notes": "Remove stale version from Apps page & duplicate line from About, redesign Local LLM UI with top-right Settings gear and tap tooltips, add 8 verified GPU-compatible GGUF models"
 }
