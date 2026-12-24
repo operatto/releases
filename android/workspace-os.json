@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.37",
-  "versionCode": 30,
-  "tag": "workspace-os-v0.2.37",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.37/workspace-os-0.2.37.apk",
-  "sha256": "2dd65ac875436248ab3720158ae29f8c8d24f7f5d01bfbfa26021fd26e1fe7fe",
-  "bytes": 26478760,
+  "versionName": "0.2.38",
+  "versionCode": 31,
+  "tag": "workspace-os-v0.2.38",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.38/workspace-os-0.2.38.apk",
+  "sha256": "53c2ec29ee7e500d20782514245fb812625a42725e905f049b31edf3f8277ffd",
+  "bytes": 26481264,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-24T11:59:41Z",
-  "notes": "Fix stale JNI LLM worker reuse on model switch, fix isGpuCrashLog false-positive OpenCL blacklisting, and restore 16K context (-np 1) for 2B-4B Adreno OpenCL GPU models (103-131 tok/s prefill)."
+  "publishedAt": "2026-12-24T15:31:12Z",
+  "notes": "Fix Android AMS crash-ban on LlmChatService (clean LlamaJni.terminate + unbind before exit), strip -dev GPUOpenCL on ProcessBuilder fallback, add RAM-aware OpenCL/CPU selection + Q8_0 KV cache + automatic OOM CPU fallback."
 }
