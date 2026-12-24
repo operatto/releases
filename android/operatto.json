@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.36",
-  "versionCode": 35,
-  "tag": "operatto-android-v0.2.36",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.36/operatto-0.2.36.apk",
-  "sha256": "9e4151d7779dc0059cc65c4ab2f97e2b95240929cf073616760d00664ee651c5",
-  "bytes": 26853572,
+  "versionName": "0.2.37",
+  "versionCode": 36,
+  "tag": "operatto-android-v0.2.37",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.37/operatto-0.2.37.apk",
+  "sha256": "b9f45282c13723b7ef9e5da269bca0c6068f2456a1b9b8379ab73486d8a82667",
+  "bytes": 26863596,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-23T10:25:56Z",
-  "notes": "Remove stale version from Apps page & duplicate line from About, redesign Local LLM UI with top-right Settings gear and tap tooltips, add 8 verified GPU-compatible GGUF models"
+  "publishedAt": "2026-12-24T09:16:34Z",
+  "notes": "Self-heal broken PRoot .l2s symlinks and missing @operatto/core bundles (unpack directly without mv, clear wedged upgrade.state, fallback or sync cloud release), plus Workspace OS v0.2.36 local LLM fixes."
 }
