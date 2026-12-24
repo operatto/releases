@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.36",
-  "versionCode": 29,
-  "tag": "workspace-os-v0.2.36",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.36/workspace-os-0.2.36.apk",
-  "sha256": "d2dec13624a705770b82535c80d79ad72924e520c4588d27bc773f8797f7e59b",
-  "bytes": 26478516,
+  "versionName": "0.2.37",
+  "versionCode": 30,
+  "tag": "workspace-os-v0.2.37",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.37/workspace-os-0.2.37.apk",
+  "sha256": "2dd65ac875436248ab3720158ae29f8c8d24f7f5d01bfbfa26021fd26e1fe7fe",
+  "bytes": 26478760,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-24T09:14:01Z",
-  "notes": "Fix Gemma 4 E2B/E4B (ARM64 SIMD ~25 tok/s) & Qwen 3 4B Instruct (8K OpenCL VRAM cap, -np 1, auto-fit partial GPU/CPU offload for >3.5GB models), plus opencode-local (on-demand MCPs) and aider-local."
+  "publishedAt": "2026-12-24T11:59:41Z",
+  "notes": "Fix stale JNI LLM worker reuse on model switch, fix isGpuCrashLog false-positive OpenCL blacklisting, and restore 16K context (-np 1) for 2B-4B Adreno OpenCL GPU models (103-131 tok/s prefill)."
 }
