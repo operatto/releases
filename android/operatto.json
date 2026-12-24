@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.37",
-  "versionCode": 36,
-  "tag": "operatto-android-v0.2.37",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.37/operatto-0.2.37.apk",
-  "sha256": "b9f45282c13723b7ef9e5da269bca0c6068f2456a1b9b8379ab73486d8a82667",
-  "bytes": 26863596,
+  "versionName": "0.2.39",
+  "versionCode": 38,
+  "tag": "operatto-android-v0.2.39",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.39/operatto-0.2.39.apk",
+  "sha256": "00a076c069d34b607ecbf11e551d6e8728082d8e49cf12dddf8254dcfc907387",
+  "bytes": 26865324,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-24T09:16:34Z",
-  "notes": "Self-heal broken PRoot .l2s symlinks and missing @operatto/core bundles (unpack directly without mv, clear wedged upgrade.state, fallback or sync cloud release), plus Workspace OS v0.2.36 local LLM fixes."
+  "publishedAt": "2026-12-24T15:34:49Z",
+  "notes": "Bundle Workspace OS v0.2.38 local LLM stability fixes (clean JNI service unbind lifecycle, RAM-aware GPU/CPU + Q8_0 KV fallback)."
 }
