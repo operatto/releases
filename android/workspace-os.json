@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.35",
-  "versionCode": 28,
-  "tag": "workspace-os-v0.2.35",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.35/workspace-os-0.2.35.apk",
-  "sha256": "7c05e9cecfbe5de13fe3ecc7c29ffaf115ce6fd6d4adc578bc43802e7d5a2635",
-  "bytes": 26469016,
+  "versionName": "0.2.36",
+  "versionCode": 29,
+  "tag": "workspace-os-v0.2.36",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.36/workspace-os-0.2.36.apk",
+  "sha256": "d2dec13624a705770b82535c80d79ad72924e520c4588d27bc773f8797f7e59b",
+  "bytes": 26478516,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-23T10:22:54Z",
-  "notes": "Remove stale version from Apps page & duplicate line from About, redesign Local LLM UI with top-right Settings gear and tap tooltips, add 8 verified GPU-compatible GGUF models"
+  "publishedAt": "2026-12-24T09:14:01Z",
+  "notes": "Fix Gemma 4 E2B/E4B (ARM64 SIMD ~25 tok/s) & Qwen 3 4B Instruct (8K OpenCL VRAM cap, -np 1, auto-fit partial GPU/CPU offload for >3.5GB models), plus opencode-local (on-demand MCPs) and aider-local."
 }
