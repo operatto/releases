@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.41",
-  "versionCode": 34,
-  "tag": "workspace-os-v0.2.41",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.41/workspace-os-0.2.41.apk",
-  "sha256": "3f40284df94aa8081a8e60ebb9b7f0a975f6532d036f15281e222591bed953d1",
-  "bytes": 122826772,
+  "versionName": "0.2.42",
+  "versionCode": 35,
+  "tag": "workspace-os-v0.2.42",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.42/workspace-os-0.2.42.apk",
+  "sha256": "0a310c0b8679d992bca0272f824882bafdc7db04d8eebfeaac4b05d520b1c106",
+  "bytes": 122830916,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-25T21:14:36Z",
-  "notes": "Embeds Qualcomm GenieX Hexagon HTP NPU directly inside Workspace OS (isolated :npu_host process) with full Qualcomm AI Hub QAIRT downloads, live speed metrics, and compute backend controls in Apps -> Local LLM."
+  "publishedAt": "2026-12-25T22:11:31Z",
+  "notes": "Fixes embedded Hexagon NPU service reliability (binds :npu_host with BIND_IMPORTANT foreground priority + automatic crash recovery & exit diagnostics), adds Pause/Resume/Discard + auto-retry for Qualcomm AI Hub downloads, and adds live NPU logs in Apps -> Local LLM."
 }
