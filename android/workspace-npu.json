@@ -1,0 +1,13 @@
+{
+  "app": "workspace-npu",
+  "applicationId": "dev.workspaceos.npu",
+  "versionName": "0.1.2",
+  "versionCode": 3,
+  "tag": "workspace-npu-v0.1.2",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-npu-v0.1.2/workspace-npu-0.1.2.apk",
+  "sha256": "176649a9776dc71692d8ce309929f1e9412d960bde443c78a218e571259c4f16",
+  "bytes": 97837627,
+  "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
+  "publishedAt": "2026-12-25T20:14:06Z",
+  "notes": "Adds in-app auto-update detection and SHA-256-verified installer backed by android/workspace-npu.json on operatto/releases, plus AI Hub download fixes."
+}
