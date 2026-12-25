@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.42",
-  "versionCode": 35,
-  "tag": "workspace-os-v0.2.42",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.42/workspace-os-0.2.42.apk",
-  "sha256": "0a310c0b8679d992bca0272f824882bafdc7db04d8eebfeaac4b05d520b1c106",
-  "bytes": 122830916,
+  "versionName": "0.2.43",
+  "versionCode": 36,
+  "tag": "workspace-os-v0.2.43",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.43/workspace-os-0.2.43.apk",
+  "sha256": "5a7597b7b2014f020ba917d804428be05837904e64f6534660a4e6b9bcde42ca",
+  "bytes": 122834044,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-25T22:11:31Z",
-  "notes": "Fixes embedded Hexagon NPU service reliability (binds :npu_host with BIND_IMPORTANT foreground priority + automatic crash recovery & exit diagnostics), adds Pause/Resume/Discard + auto-retry for Qualcomm AI Hub downloads, and adds live NPU logs in Apps -> Local LLM."
+  "publishedAt": "2026-12-25T23:49:16Z",
+  "notes": "Prevents NPU OOMs from crashing Workspace OS (drops BIND_IMPORTANT on :npu_host so LMKD always spares the main app), adds accurate 1.75x pinned DSP RAM guard before QAIRT loads, eliminates redundant 8s NPU reloads on Start, sorts phone-friendly 0.6B-3B AI Hub models first with RAM hints, and fixes Pause/Resume/Discard race condition."
 }
