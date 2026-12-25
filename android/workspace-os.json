@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.40",
-  "versionCode": 33,
-  "tag": "workspace-os-v0.2.40",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.40/workspace-os-0.2.40.apk",
-  "sha256": "8b252a7257c11bb4f77504eeb476280768b07a51aa843a50d9969bc0068b3dc3",
-  "bytes": 26483464,
+  "versionName": "0.2.41",
+  "versionCode": 34,
+  "tag": "workspace-os-v0.2.41",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.41/workspace-os-0.2.41.apk",
+  "sha256": "3f40284df94aa8081a8e60ebb9b7f0a975f6532d036f15281e222591bed953d1",
+  "bytes": 122826772,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-25T13:24:14Z",
-  "notes": "Auto-bridge to standalone Workspace NPU companion app (Qualcomm GenieX Hexagon HTP on 127.0.0.1:8084) in Local LLM, OpenCode, and Aider."
+  "publishedAt": "2026-12-25T21:14:36Z",
+  "notes": "Embeds Qualcomm GenieX Hexagon HTP NPU directly inside Workspace OS (isolated :npu_host process) with full Qualcomm AI Hub QAIRT downloads, live speed metrics, and compute backend controls in Apps -> Local LLM."
 }
