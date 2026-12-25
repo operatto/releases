@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.38",
-  "versionCode": 31,
-  "tag": "workspace-os-v0.2.38",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.38/workspace-os-0.2.38.apk",
-  "sha256": "53c2ec29ee7e500d20782514245fb812625a42725e905f049b31edf3f8277ffd",
-  "bytes": 26481264,
+  "versionName": "0.2.39",
+  "versionCode": 32,
+  "tag": "workspace-os-v0.2.39",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.39/workspace-os-0.2.39.apk",
+  "sha256": "cd05344e393e796f4e8670272dfd537a71e9e5ef016e9f786433d477eae27469",
+  "bytes": 26481548,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-24T15:31:12Z",
-  "notes": "Fix Android AMS crash-ban on LlmChatService (clean LlamaJni.terminate + unbind before exit), strip -dev GPUOpenCL on ProcessBuilder fallback, add RAM-aware OpenCL/CPU selection + Q8_0 KV cache + automatic OOM CPU fallback."
+  "publishedAt": "2026-12-25T05:05:37Z",
+  "notes": "Slim opencode-local default agent from ~10K to ~3K tokens (plus --chat ~1.1K), add Adreno Q4_0 GPU-accelerated models & compact 8B IQ2 models, and add OpenCL GPU safety guards (8K cap, -b 512 -ub 256, 400ms KGSL cooldown)."
 }
