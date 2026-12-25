@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.42",
-  "versionCode": 41,
-  "tag": "operatto-android-v0.2.42",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.42/operatto-0.2.42.apk",
-  "sha256": "557e6338d53c5d7ee94340e78d72c957ecbc6561a29e6e2e5f6627a22b044d5b",
-  "bytes": 123211732,
+  "versionName": "0.2.43",
+  "versionCode": 42,
+  "tag": "operatto-android-v0.2.43",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.43/operatto-0.2.43.apk",
+  "sha256": "8e7313b4aa91bcd1b879420a814c3f96cee648823709fe27bae741e83f42e9f5",
+  "bytes": 123216664,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-25T21:19:52Z",
-  "notes": "Embeds Qualcomm GenieX Hexagon HTP NPU directly inside Operatto Android (isolated :npu_host process) with unified Local LLM AI Hub support."
+  "publishedAt": "2026-12-25T22:15:38Z",
+  "notes": "Includes Workspace OS v0.2.42 Hexagon NPU reliability, Pause/Resume/Discard AI Hub downloads, and automatic :npu_host recovery."
 }
