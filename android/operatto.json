@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.40",
-  "versionCode": 39,
-  "tag": "operatto-android-v0.2.40",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.40/operatto-0.2.40.apk",
-  "sha256": "c452d309bbf6853039930cf44a5f52108be7c72e9df844da39ee811289fc4a13",
-  "bytes": 26860560,
+  "versionName": "0.2.41",
+  "versionCode": 40,
+  "tag": "operatto-android-v0.2.41",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.41/operatto-0.2.41.apk",
+  "sha256": "0b6ced553f29d42c0555f4c517ead8dbaa7b05b0ab81c54655fafb9d00dc57ae",
+  "bytes": 26866924,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-25T05:26:10Z",
-  "notes": "Bundle Workspace OS v0.2.39: slim opencode-local (~3K tokens / --chat ~1.1K), Adreno Q4_0 fast GPU models, compact 8B IQ2 models, and Adreno GPU watchdog safety caps."
+  "publishedAt": "2026-12-25T13:30:10Z",
+  "notes": "Includes Workspace OS v0.2.40 auto-bridge to standalone Workspace NPU companion app (Qualcomm GenieX Hexagon HTP)."
 }
