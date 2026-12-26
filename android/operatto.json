@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.45",
-  "versionCode": 44,
-  "tag": "operatto-android-v0.2.45",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.45/operatto-0.2.45.apk",
-  "sha256": "29a92eaefea56821c16bab92801e382ecd7d6d6f7f87b114d03e97922f5854b0",
-  "bytes": 123219308,
+  "versionName": "0.2.46",
+  "versionCode": 45,
+  "tag": "operatto-android-v0.2.46",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.46/operatto-0.2.46.apk",
+  "sha256": "de1f46d6fabd39f5e9c46b8a8d3b4364d025eb18334d959b78352665d7874c19",
+  "bytes": 123220840,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-26T06:11:35Z",
-  "notes": "Includes Workspace OS v0.2.44 --no-mmap ARM64 CPU weight repacking and pure Hexagon HTP v79 NPU routing for 3B-8B Q4_0 GGUFs."
+  "publishedAt": "2026-12-26T12:16:27Z",
+  "notes": "Includes Workspace OS v0.2.45 Hexagon NPU fixes (fixes 'NPU model not installed', 8B full Hexagon NPU, Gemma 3 tool fix, and --load-mode none --repack)."
 }
