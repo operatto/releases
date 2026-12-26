@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.44",
-  "versionCode": 37,
-  "tag": "workspace-os-v0.2.44",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.44/workspace-os-0.2.44.apk",
-  "sha256": "492874ea1118fa5167b3ce654a82f50525111ee3ed091c8867e51387b6d0fdab",
-  "bytes": 122835016,
+  "versionName": "0.2.45",
+  "versionCode": 38,
+  "tag": "workspace-os-v0.2.45",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.45/workspace-os-0.2.45.apk",
+  "sha256": "119597a73d9fd0f324ec6b1d933e0054c4804274556f814e0ef1c1f6e98fb34a",
+  "bytes": 122835480,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-26T06:09:09Z",
-  "notes": "Adds PocketPal/GenieX-style --no-mmap ARM64 SIMD weight repacking for CPU GGUFs (2-3x faster Qwen3.5-4B/Gemma4 with zero page-fault stalls), routes Q4_0 GGUFs (3B, 4B, and 7B/8B with RAM-aware partial-layer offload) directly to pure Hexagon HTP v79 NPU (0 GPU VRAM, ~2.9-3.5 GB RAM instead of QAIRT's 5.8 GB, ~4s load, 350 tok/s prefill), and adds 2048 context option + 7B/8B Q4_0 Hexagon NPU catalog models."
+  "publishedAt": "2026-12-26T12:06:54Z",
+  "notes": "Fixes 'NPU model not installed' in opencode-local (verifies live loaded model in running(), forwards _modelPath/_ctx/_ngl, and stops chatCompletions from reloading loaded models), removes broken partial ngl split so DeepSeek R1 8B Q4_0 runs cleanly on full Hexagon HTP v79 NPU (81 tok/s prefill, 13.4 tok/s decode), fixes Gemma 3 4B <unused25> tool-grammar bug, and fixes llama-server b12192 CPU repacking flag (--load-mode none --repack)."
 }
