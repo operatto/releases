@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.44",
-  "versionCode": 43,
-  "tag": "operatto-android-v0.2.44",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.44/operatto-0.2.44.apk",
-  "sha256": "d357081bbf1959b458bfc4ec388f969b5a0ffb2d5020ba8a22c4f2fbbadc4c63",
-  "bytes": 123218920,
+  "versionName": "0.2.45",
+  "versionCode": 44,
+  "tag": "operatto-android-v0.2.45",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.45/operatto-0.2.45.apk",
+  "sha256": "29a92eaefea56821c16bab92801e382ecd7d6d6f7f87b114d03e97922f5854b0",
+  "bytes": 123219308,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-25T23:52:55Z",
-  "notes": "Includes Workspace OS v0.2.43 Hexagon NPU RAM guard, LMKD crash isolation, instant reuse of loaded NPU models, and safe Pause/Resume/Discard."
+  "publishedAt": "2026-12-26T06:11:35Z",
+  "notes": "Includes Workspace OS v0.2.44 --no-mmap ARM64 CPU weight repacking and pure Hexagon HTP v79 NPU routing for 3B-8B Q4_0 GGUFs."
 }
