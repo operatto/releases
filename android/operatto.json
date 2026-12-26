@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.46",
-  "versionCode": 45,
-  "tag": "operatto-android-v0.2.46",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.46/operatto-0.2.46.apk",
-  "sha256": "de1f46d6fabd39f5e9c46b8a8d3b4364d025eb18334d959b78352665d7874c19",
-  "bytes": 123220840,
+  "versionName": "0.2.47",
+  "versionCode": 46,
+  "tag": "operatto-android-v0.2.47",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.47/operatto-0.2.47.apk",
+  "sha256": "b5cb2b6b0d78abc64badd7bf11fabdb5e2066572f74ddfa8f2ac3bd7114e8007",
+  "bytes": 123233828,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-26T12:16:27Z",
-  "notes": "Includes Workspace OS v0.2.45 Hexagon NPU fixes (fixes 'NPU model not installed', 8B full Hexagon NPU, Gemma 3 tool fix, and --load-mode none --repack)."
+  "publishedAt": "2026-12-26T15:23:21Z",
+  "notes": "Processes app: live GPU (Adreno utilization, clock, temp, VRAM) and Hexagon NPU (state, die temp, DMA pool, speed) metrics + compute consumers with Unload/Stop controls. Terminals: long-press tab to Move (arrows + drag, persisted order) or Reset session (clears screen and starts a fresh shell)."
 }
