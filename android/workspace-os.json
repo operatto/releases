@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.43",
-  "versionCode": 36,
-  "tag": "workspace-os-v0.2.43",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.43/workspace-os-0.2.43.apk",
-  "sha256": "5a7597b7b2014f020ba917d804428be05837904e64f6534660a4e6b9bcde42ca",
-  "bytes": 122834044,
+  "versionName": "0.2.44",
+  "versionCode": 37,
+  "tag": "workspace-os-v0.2.44",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.44/workspace-os-0.2.44.apk",
+  "sha256": "492874ea1118fa5167b3ce654a82f50525111ee3ed091c8867e51387b6d0fdab",
+  "bytes": 122835016,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-25T23:49:16Z",
-  "notes": "Prevents NPU OOMs from crashing Workspace OS (drops BIND_IMPORTANT on :npu_host so LMKD always spares the main app), adds accurate 1.75x pinned DSP RAM guard before QAIRT loads, eliminates redundant 8s NPU reloads on Start, sorts phone-friendly 0.6B-3B AI Hub models first with RAM hints, and fixes Pause/Resume/Discard race condition."
+  "publishedAt": "2026-12-26T06:09:09Z",
+  "notes": "Adds PocketPal/GenieX-style --no-mmap ARM64 SIMD weight repacking for CPU GGUFs (2-3x faster Qwen3.5-4B/Gemma4 with zero page-fault stalls), routes Q4_0 GGUFs (3B, 4B, and 7B/8B with RAM-aware partial-layer offload) directly to pure Hexagon HTP v79 NPU (0 GPU VRAM, ~2.9-3.5 GB RAM instead of QAIRT's 5.8 GB, ~4s load, 350 tok/s prefill), and adds 2048 context option + 7B/8B Q4_0 Hexagon NPU catalog models."
 }
