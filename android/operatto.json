@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.49",
-  "versionCode": 48,
-  "tag": "operatto-android-v0.2.49",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.49/operatto-0.2.49.apk",
-  "sha256": "a6f059ea2dbed93843ebcbb8d9d7ce9992c1c141bbdd3485686cd5df54b79486",
-  "bytes": 123252404,
+  "versionName": "0.2.50",
+  "versionCode": 49,
+  "tag": "operatto-android-v0.2.50",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.50/operatto-0.2.50.apk",
+  "sha256": "d01330c6cd2b1f0b8604973dbced5188175c836dfc7dcf395d9a445731c30343",
+  "bytes": 123253228,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-27T18:02:05Z",
-  "notes": "Local LLM & NPU fixes: avoid GenieX SIGABRT on Ministral 3 and SWA <unused25> loop on Gemma 3 (auto-route to llama-server + transparent crash fallback), add NPU context-trim guard and repetition circuit-breaker, pass full SamplerConfig (repeat/presence/frequency penalties, min_p, top_k, top_p, temp), and add PocketPal-style per-model calibration settings (⚙) + dynamic per-request model_config / X-Model-Config overrides."
+  "publishedAt": "2026-12-27T23:27:39Z",
+  "notes": "Local LLM UI: redesigned model cards into a clean 2-row phone-first layout (full-width title, size, and description on row 1; full-width primary action, As decision, settings gear, and trash icon on row 2)."
 }
