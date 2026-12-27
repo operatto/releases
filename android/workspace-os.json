@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.47",
-  "versionCode": 40,
-  "tag": "workspace-os-v0.2.47",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.47/workspace-os-0.2.47.apk",
-  "sha256": "c59fba10c7cbc92d24a6852e29a39bc89e75b816e974294e02629f61f0b9ee0c",
-  "bytes": 122865804,
+  "versionName": "0.2.48",
+  "versionCode": 41,
+  "tag": "workspace-os-v0.2.48",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.48/workspace-os-0.2.48.apk",
+  "sha256": "8395343fd960d954c16870023dfb1bb694ea4beebc0ac09e4b2964789812d762",
+  "bytes": 122865644,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-27T17:58:48Z",
-  "notes": "Local LLM & NPU fixes: avoid GenieX SIGABRT on Ministral 3 and SWA <unused25> loop on Gemma 3 (auto-route to llama-server + transparent crash fallback), add NPU context-trim guard and repetition circuit-breaker, pass full SamplerConfig (repeat/presence/frequency penalties, min_p, top_k, top_p, temp), and add PocketPal-style per-model calibration settings (⚙) + dynamic per-request model_config / X-Model-Config overrides."
+  "publishedAt": "2026-12-27T23:23:09Z",
+  "notes": "Local LLM UI: redesigned model cards into a clean 2-row phone-first layout (full-width title, size, and description on row 1; full-width primary action, As decision, settings gear, and trash icon on row 2)."
 }
