@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.47",
-  "versionCode": 46,
-  "tag": "operatto-android-v0.2.47",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.47/operatto-0.2.47.apk",
-  "sha256": "b5cb2b6b0d78abc64badd7bf11fabdb5e2066572f74ddfa8f2ac3bd7114e8007",
-  "bytes": 123233828,
+  "versionName": "0.2.48",
+  "versionCode": 47,
+  "tag": "operatto-android-v0.2.48",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.48/operatto-0.2.48.apk",
+  "sha256": "ca766af6009645516ee56a3bc623a492f432bb6a49ad5dbd63b0616cd8eeb75e",
+  "bytes": 123234056,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-26T15:23:21Z",
-  "notes": "Processes app: live GPU (Adreno utilization, clock, temp, VRAM) and Hexagon NPU (state, die temp, DMA pool, speed) metrics + compute consumers with Unload/Stop controls. Terminals: long-press tab to Move (arrows + drag, persisted order) or Reset session (clears screen and starts a fresh shell)."
+  "publishedAt": "2026-12-27T02:49:03Z",
+  "notes": "Fix Operatto Mobile boot loop (ENOENT on pruned upgrade.state.from in supervisor.mjs): reconcile orphaned staged/pending/failed upgrade.state before startup, protect upgrade.state versions during release pruning, and wake promptly on early boot exits."
 }
