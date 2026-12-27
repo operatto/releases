@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.46",
-  "versionCode": 39,
-  "tag": "workspace-os-v0.2.46",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.46/workspace-os-0.2.46.apk",
-  "sha256": "d2619544e66f1840fc1090d5f8855540c7831715a1202e5dd4a17a77430e88ff",
-  "bytes": 122848820,
+  "versionName": "0.2.47",
+  "versionCode": 40,
+  "tag": "workspace-os-v0.2.47",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.47/workspace-os-0.2.47.apk",
+  "sha256": "c59fba10c7cbc92d24a6852e29a39bc89e75b816e974294e02629f61f0b9ee0c",
+  "bytes": 122865804,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-26T15:13:34Z",
-  "notes": "Processes app: live GPU (Adreno utilization, clock, temp, VRAM) and Hexagon NPU (state, die temp, DMA pool, speed) metrics + compute consumers with Unload/Stop controls. Terminals: long-press tab to Move (arrows + drag, persisted order) or Reset session (clears screen and starts a fresh shell)."
+  "publishedAt": "2026-12-27T17:58:48Z",
+  "notes": "Local LLM & NPU fixes: avoid GenieX SIGABRT on Ministral 3 and SWA <unused25> loop on Gemma 3 (auto-route to llama-server + transparent crash fallback), add NPU context-trim guard and repetition circuit-breaker, pass full SamplerConfig (repeat/presence/frequency penalties, min_p, top_k, top_p, temp), and add PocketPal-style per-model calibration settings (⚙) + dynamic per-request model_config / X-Model-Config overrides."
 }
