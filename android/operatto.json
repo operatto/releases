@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.48",
-  "versionCode": 47,
-  "tag": "operatto-android-v0.2.48",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.48/operatto-0.2.48.apk",
-  "sha256": "ca766af6009645516ee56a3bc623a492f432bb6a49ad5dbd63b0616cd8eeb75e",
-  "bytes": 123234056,
+  "versionName": "0.2.49",
+  "versionCode": 48,
+  "tag": "operatto-android-v0.2.49",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.49/operatto-0.2.49.apk",
+  "sha256": "a6f059ea2dbed93843ebcbb8d9d7ce9992c1c141bbdd3485686cd5df54b79486",
+  "bytes": 123252404,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-27T02:49:03Z",
-  "notes": "Fix Operatto Mobile boot loop (ENOENT on pruned upgrade.state.from in supervisor.mjs): reconcile orphaned staged/pending/failed upgrade.state before startup, protect upgrade.state versions during release pruning, and wake promptly on early boot exits."
+  "publishedAt": "2026-12-27T18:02:05Z",
+  "notes": "Local LLM & NPU fixes: avoid GenieX SIGABRT on Ministral 3 and SWA <unused25> loop on Gemma 3 (auto-route to llama-server + transparent crash fallback), add NPU context-trim guard and repetition circuit-breaker, pass full SamplerConfig (repeat/presence/frequency penalties, min_p, top_k, top_p, temp), and add PocketPal-style per-model calibration settings (⚙) + dynamic per-request model_config / X-Model-Config overrides."
 }
