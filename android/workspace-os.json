@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.49",
-  "versionCode": 42,
-  "tag": "workspace-os-v0.2.49",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.49/workspace-os-0.2.49.apk",
-  "sha256": "d09a405ac25a5e7eb14b317eeeecf3909eadc220e89dc23e57e34b50b13b4580",
-  "bytes": 122870888,
+  "versionName": "0.2.50",
+  "versionCode": 43,
+  "tag": "workspace-os-v0.2.50",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.50/workspace-os-0.2.50.apk",
+  "sha256": "c055a921cb7067b766676011d1084cd38f075ffb87b74540c7272738f92c4ff6",
+  "bytes": 122878716,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-28T01:46:02Z",
-  "notes": "Local LLM UI: show installed models first (running models floated to top) with an Add model button (+ header icon) opening a searchable/filterable catalog (All, Hexagon NPU, GGUF, Embeddings, plus Custom Hugging Face GGUF)."
+  "publishedAt": "2026-12-28T13:58:45Z",
+  "notes": "Local LLM: unified model library (one card per model with NPU/GPU/CPU hardware badges and selectable compute binaries), fixed NPU->Vulkan silent fallback & added Vulkan RAM guard, stopped QAIRT reload on every request, filtered NPU logs per model, fixed OpenCode turn-1 compaction loop, and normalized messages for Gemma 3 strict role alternation."
 }
