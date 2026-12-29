@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.50",
-  "versionCode": 43,
-  "tag": "workspace-os-v0.2.50",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.50/workspace-os-0.2.50.apk",
-  "sha256": "c055a921cb7067b766676011d1084cd38f075ffb87b74540c7272738f92c4ff6",
-  "bytes": 122878716,
+  "versionName": "0.2.51",
+  "versionCode": 44,
+  "tag": "workspace-os-v0.2.51",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.51/workspace-os-0.2.51.apk",
+  "sha256": "da9a070ce713dec6277b3a3aa363a680a03270a70ac9c3cccdaa7315899c99d1",
+  "bytes": 122879348,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-28T13:58:45Z",
-  "notes": "Local LLM: unified model library (one card per model with NPU/GPU/CPU hardware badges and selectable compute binaries), fixed NPU->Vulkan silent fallback & added Vulkan RAM guard, stopped QAIRT reload on every request, filtered NPU logs per model, fixed OpenCode turn-1 compaction loop, and normalized messages for Gemma 3 strict role alternation."
+  "publishedAt": "2026-12-29T00:17:23Z",
+  "notes": "Hexagon NPU Q4_0/Q8_0 catalog upgrade (Gemma 4 E4B/E2B, Qwen 3.5 0.8B/2B/4B/9B, Phi-4 Mini 3.8B, Qwen 3 8B, LFM 2/2.5) + VTCM nUBatch=128 & 2/4-thread thermal tuning"
 }
