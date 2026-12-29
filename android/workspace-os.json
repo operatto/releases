@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.58",
-  "versionCode": 51,
-  "tag": "workspace-os-v0.2.58",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.58/workspace-os-0.2.58.apk",
-  "sha256": "404bd6202398458d930185f757e270437c87e9bafd73cdb2ef7878a56283bdd8",
-  "bytes": 122978976,
+  "versionName": "0.2.59",
+  "versionCode": 52,
+  "tag": "workspace-os-v0.2.59",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.59/workspace-os-0.2.59.apk",
+  "sha256": "b1bd74dae3ae6f1e794b6ed53038640d30ed94f00e815321e4b4e506a8833f1c",
+  "bytes": 122981784,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-29T21:49:39Z",
-  "notes": "Interactive tap/arrow slash pickers (/model, /mode, /mcp, /config, /resume, /benchmarks), live terminal status bar + Shift+Tab mode cycler, full MCP OAuth 2.1/PKCE + device auth reuse + disconnect, and clickable Model Benchmarks reference view in Apps → Local Agent."
+  "publishedAt": "2026-12-29T23:37:18Z",
+  "notes": "Prevent AICore 5-COMPUTE_ERROR (inference mutex, tool-aware context budget, safe FunctionCall/Response pair trimming, auto-retry), smart auto-model selection over Gemini Nano for tasks/MCPs, cross-step tool dedup, and fix /v1/models 404 when AICore is active."
 }
