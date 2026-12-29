@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.57",
-  "versionCode": 56,
-  "tag": "operatto-android-v0.2.57",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.57/operatto-0.2.57.apk",
-  "sha256": "458c21552ebbd2b3ed9af02a1c50fdb1b0766fa3e494bdaae666de62d31068d5",
-  "bytes": 123296948,
+  "versionName": "0.2.58",
+  "versionCode": 57,
+  "tag": "operatto-android-v0.2.58",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.58/operatto-0.2.58.apk",
+  "sha256": "ce8ef21cca7554e83c518a8d04d385178ce353d6a21dd0d73983b231d4c1431b",
+  "bytes": 123327792,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-29T13:19:14Z",
-  "notes": "Includes Workspace OS v0.2.55: tappable file paths -> Editor, wos-ctx Context Compiler, and wos-agent Autonomous Local Agent"
+  "publishedAt": "2026-12-29T15:04:48Z",
+  "notes": "Includes Workspace OS v0.2.56: Local Agent app UI + full wos-agent slash-command CLI with resumable sessions & MCP tools"
 }
