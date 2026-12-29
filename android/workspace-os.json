@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.55",
-  "versionCode": 48,
-  "tag": "workspace-os-v0.2.55",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.55/workspace-os-0.2.55.apk",
-  "sha256": "4f12fbcdb036de383b4205cede5205b639f04846a1966e26365517aefaf86fbe",
-  "bytes": 122909156,
+  "versionName": "0.2.56",
+  "versionCode": 49,
+  "tag": "workspace-os-v0.2.56",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.56/workspace-os-0.2.56.apk",
+  "sha256": "cf54ad67f44029802218f302e73b90d37680b389a765f62a49bd83ef55190e17",
+  "bytes": 122942600,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-29T12:55:21Z",
-  "notes": "Tappable file paths in terminal LinkBar -> Open in Editor, Phase 1 Context Compiler (wos-ctx: AST Repo Map + hybrid rg/BM25/:8082 vector search + memory), and Phase 2 Autonomous Local Agent (wos-agent: Plan -> Fresh-Step Execute -> Syntax Rollback -> Ralph Verification Loop)"
+  "publishedAt": "2026-12-29T15:00:15Z",
+  "notes": "Add Local Agent app (Apps -> Local Agent) with session launcher/resume, MCP tools inspection & toggles, shared config synced 1:1 with upgraded wos-agent slash-command CLI (/help, /model, /config, /mcp, /sessions, /resume, /ctx, /memory, /plan, /diff, /verify)"
 }
