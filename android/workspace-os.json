@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.57",
-  "versionCode": 50,
-  "tag": "workspace-os-v0.2.57",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.57/workspace-os-0.2.57.apk",
-  "sha256": "31cc91120fd8c8b0561feebfaab4a4014295fb1fdd87c2e88831484866be4e8c",
-  "bytes": 122948524,
+  "versionName": "0.2.58",
+  "versionCode": 51,
+  "tag": "workspace-os-v0.2.58",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.58/workspace-os-0.2.58.apk",
+  "sha256": "404bd6202398458d930185f757e270437c87e9bafd73cdb2ef7878a56283bdd8",
+  "bytes": 122978976,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-29T16:10:15Z",
-  "notes": "Benchmarked & upgraded wos-agent: live / slash-command TUI dropdown with arrow navigation & arg hints, 3-mode intent router (chat/ask/task), edit_block unescape & unique-line guardrail (Qwen 3 4B & Qwen 3.5 4B both 3/3 E2E pass on Hexagon NPU), and embed NPU-eviction fix"
+  "publishedAt": "2026-12-29T21:49:39Z",
+  "notes": "Interactive tap/arrow slash pickers (/model, /mode, /mcp, /config, /resume, /benchmarks), live terminal status bar + Shift+Tab mode cycler, full MCP OAuth 2.1/PKCE + device auth reuse + disconnect, and clickable Model Benchmarks reference view in Apps → Local Agent."
 }
