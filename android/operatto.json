@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.52",
-  "versionCode": 51,
-  "tag": "operatto-android-v0.2.52",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.52/operatto-0.2.52.apk",
-  "sha256": "3bded4f6f08a19292d5b624afc289e8ca24f79ff580c11577bbb278bf6f831ac",
-  "bytes": 123265600,
+  "versionName": "0.2.53",
+  "versionCode": 52,
+  "tag": "operatto-android-v0.2.53",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.53/operatto-0.2.53.apk",
+  "sha256": "f3645d49205f23545bd35c429ca6c0d1cdf67f5ef463bd024898472b11011d7a",
+  "bytes": 123266112,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-28T14:02:31Z",
-  "notes": "Local LLM: unified model library (one card per model with NPU/GPU/CPU hardware badges and selectable compute binaries), fixed NPU->Vulkan silent fallback & added Vulkan RAM guard, stopped QAIRT reload on every request, filtered NPU logs per model, fixed OpenCode turn-1 compaction loop, and normalized messages for Gemma 3 strict role alternation."
+  "publishedAt": "2026-12-29T00:22:28Z",
+  "notes": "Includes Workspace OS v0.2.51: Hexagon NPU Q4_0/Q8_0 catalog upgrade + VTCM nUBatch=128 & 2/4-thread thermal tuning"
 }
