@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.54",
-  "versionCode": 53,
-  "tag": "operatto-android-v0.2.54",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.54/operatto-0.2.54.apk",
-  "sha256": "eaee2e408d23a46669ccc2a7ee45908ffafadd7c64027f08cb3c12cb65880f6b",
-  "bytes": 123270416,
+  "versionName": "0.2.55",
+  "versionCode": 54,
+  "tag": "operatto-android-v0.2.55",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.55/operatto-0.2.55.apk",
+  "sha256": "460fa3f112ffb1e5c1060eccff3c5993501ca95ea75abbb21e0359bbdc7194ac",
+  "bytes": 123273792,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-29T03:17:54Z",
-  "notes": "Includes Workspace OS v0.2.52: 16K/32K NPU context settings, Local LLM scroll fix, and Qwen 3.5 XML + Gemma 4 tool call parsing"
+  "publishedAt": "2026-12-29T10:02:14Z",
+  "notes": "Includes Workspace OS v0.2.53: Qwen 3.5 reasoning_content & multi-turn context fixes + natural 1:1 terminal touch scrolling with fling momentum"
 }
