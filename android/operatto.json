@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.60",
-  "versionCode": 59,
-  "tag": "operatto-android-v0.2.60",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.60/operatto-0.2.60.apk",
-  "sha256": "01fccb56e3213082039be83081cca67e9e7f8c8b4bcaaa842c971666a8ab1948",
-  "bytes": 123364420,
+  "versionName": "0.2.61",
+  "versionCode": 60,
+  "tag": "operatto-android-v0.2.61",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.61/operatto-0.2.61.apk",
+  "sha256": "5fbc68a0a6a00dc64a9b23fac625dda8f6bd120af2672a5e22f41b08de47fac9",
+  "bytes": 123367912,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-29T21:52:37Z",
-  "notes": "Includes Workspace OS v0.2.58: interactive tap/arrow slash pickers (/model, /mode, /mcp, /config, /resume, /benchmarks), live status bar + Shift+Tab mode cycler, full MCP OAuth/reuse/disconnect, and Model Benchmarks view in Local Agent."
+  "publishedAt": "2026-12-29T23:41:41Z",
+  "notes": "Includes Workspace OS v0.2.59: AICore 5-COMPUTE_ERROR fix, smart auto-model selection for tasks/MCPs, cross-step tool dedup, and /v1/models catalog fix."
 }
