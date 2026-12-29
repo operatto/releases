@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.56",
-  "versionCode": 49,
-  "tag": "workspace-os-v0.2.56",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.56/workspace-os-0.2.56.apk",
-  "sha256": "cf54ad67f44029802218f302e73b90d37680b389a765f62a49bd83ef55190e17",
-  "bytes": 122942600,
+  "versionName": "0.2.57",
+  "versionCode": 50,
+  "tag": "workspace-os-v0.2.57",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.57/workspace-os-0.2.57.apk",
+  "sha256": "31cc91120fd8c8b0561feebfaab4a4014295fb1fdd87c2e88831484866be4e8c",
+  "bytes": 122948524,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-29T15:00:15Z",
-  "notes": "Add Local Agent app (Apps -> Local Agent) with session launcher/resume, MCP tools inspection & toggles, shared config synced 1:1 with upgraded wos-agent slash-command CLI (/help, /model, /config, /mcp, /sessions, /resume, /ctx, /memory, /plan, /diff, /verify)"
+  "publishedAt": "2026-12-29T16:10:15Z",
+  "notes": "Benchmarked & upgraded wos-agent: live / slash-command TUI dropdown with arrow navigation & arg hints, 3-mode intent router (chat/ask/task), edit_block unescape & unique-line guardrail (Qwen 3 4B & Qwen 3.5 4B both 3/3 E2E pass on Hexagon NPU), and embed NPU-eviction fix"
 }
