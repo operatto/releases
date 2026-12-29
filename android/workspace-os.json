@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.52",
-  "versionCode": 45,
-  "tag": "workspace-os-v0.2.52",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.52/workspace-os-0.2.52.apk",
-  "sha256": "68a41c863223ce810e5decb45363eabf9cec547035d79d0ef83c9725ce51aebc",
-  "bytes": 122884492,
+  "versionName": "0.2.53",
+  "versionCode": 46,
+  "tag": "workspace-os-v0.2.53",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.53/workspace-os-0.2.53.apk",
+  "sha256": "dbbadfe5a75dc9c0dcf6bdc87eb088463c258d2220b8fe4b16c449af9136d80b",
+  "bytes": 122887436,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-29T03:14:14Z",
-  "notes": "Honor 16K/32K per-model NPU context settings, fix Local LLM opening scrolled to bottom, and parse Qwen 3.5 XML + Gemma 4 tool calls on Hexagon NPU"
+  "publishedAt": "2026-12-29T09:59:00Z",
+  "notes": "Route Qwen 3.5 <think> cleanly to reasoning_content (no stray </think>), preserve multi-turn conversation history in NPU context trimmer, and fix 1:1 natural terminal touch scrolling with Android-style fling momentum"
 }
