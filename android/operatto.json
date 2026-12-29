@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.55",
-  "versionCode": 54,
-  "tag": "operatto-android-v0.2.55",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.55/operatto-0.2.55.apk",
-  "sha256": "460fa3f112ffb1e5c1060eccff3c5993501ca95ea75abbb21e0359bbdc7194ac",
-  "bytes": 123273792,
+  "versionName": "0.2.56",
+  "versionCode": 55,
+  "tag": "operatto-android-v0.2.56",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.56/operatto-0.2.56.apk",
+  "sha256": "2834b3c94500b9f486890386020db89c69dc03a7ac52a5e302657f0a2ee86a99",
+  "bytes": 123275004,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-29T10:02:14Z",
-  "notes": "Includes Workspace OS v0.2.53: Qwen 3.5 reasoning_content & multi-turn context fixes + natural 1:1 terminal touch scrolling with fling momentum"
+  "publishedAt": "2026-12-29T10:43:36Z",
+  "notes": "Includes Workspace OS v0.2.54: Model Settings crash fix, 3-line tmux scroll, and PullToRefresh terminal guard"
 }
