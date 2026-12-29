@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.53",
-  "versionCode": 52,
-  "tag": "operatto-android-v0.2.53",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.53/operatto-0.2.53.apk",
-  "sha256": "f3645d49205f23545bd35c429ca6c0d1cdf67f5ef463bd024898472b11011d7a",
-  "bytes": 123266112,
+  "versionName": "0.2.54",
+  "versionCode": 53,
+  "tag": "operatto-android-v0.2.54",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.54/operatto-0.2.54.apk",
+  "sha256": "eaee2e408d23a46669ccc2a7ee45908ffafadd7c64027f08cb3c12cb65880f6b",
+  "bytes": 123270416,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-29T00:22:28Z",
-  "notes": "Includes Workspace OS v0.2.51: Hexagon NPU Q4_0/Q8_0 catalog upgrade + VTCM nUBatch=128 & 2/4-thread thermal tuning"
+  "publishedAt": "2026-12-29T03:17:54Z",
+  "notes": "Includes Workspace OS v0.2.52: 16K/32K NPU context settings, Local LLM scroll fix, and Qwen 3.5 XML + Gemma 4 tool call parsing"
 }
