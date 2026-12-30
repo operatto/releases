@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.65",
-  "versionCode": 58,
-  "tag": "workspace-os-v0.2.65",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.65/workspace-os-0.2.65.apk",
-  "sha256": "e4db57205c285ee992025630f717bc5c9956d8523ce523cc6524868624b621d0",
-  "bytes": 123014160,
+  "versionName": "0.2.66",
+  "versionCode": 59,
+  "tag": "workspace-os-v0.2.66",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.66/workspace-os-0.2.66.apk",
+  "sha256": "80048f0d7830e14cbec2bbc3491182bd1a29d5259175795e7881313e5651febd",
+  "bytes": 123015620,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-30T20:12:24Z",
-  "notes": "Auto-resume wos-agent terminal sessions across Workspace OS restarts and APK updates (matches claude/agy/codex/opencode, tracking the exact active session ID including /new and /resume switches)."
+  "publishedAt": "2026-12-30T23:47:38Z",
+  "notes": "Improved info tooltips across Local LLM & Local Agent: portaled backdrop so tapping anywhere outside cleanly dismisses without triggering underlying labels/inputs, added top-right X close button, and wired Android Back / Escape to close only the tooltip."
 }
