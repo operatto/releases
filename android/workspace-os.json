@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.59",
-  "versionCode": 52,
-  "tag": "workspace-os-v0.2.59",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.59/workspace-os-0.2.59.apk",
-  "sha256": "b1bd74dae3ae6f1e794b6ed53038640d30ed94f00e815321e4b4e506a8833f1c",
-  "bytes": 122981784,
+  "versionName": "0.2.60",
+  "versionCode": 53,
+  "tag": "workspace-os-v0.2.60",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.60/workspace-os-0.2.60.apk",
+  "sha256": "50f751b51794bb3412954d7d488b172d6f302b8449c5e0213a538fb01d657fa8",
+  "bytes": 122987272,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-29T23:37:18Z",
-  "notes": "Prevent AICore 5-COMPUTE_ERROR (inference mutex, tool-aware context budget, safe FunctionCall/Response pair trimming, auto-retry), smart auto-model selection over Gemini Nano for tasks/MCPs, cross-step tool dedup, and fix /v1/models 404 when AICore is active."
+  "publishedAt": "2026-12-30T01:47:07Z",
+  "notes": "Antigravity-style live dotted-checkbox plan (◌ -> spinner -> green ✓), collapsed live tool/command view with Ctrl-O live toggle and /details inspector, zero spinner bleed, and synthesized final answer + clickable file paths after every task."
 }
