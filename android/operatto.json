@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.64",
-  "versionCode": 63,
-  "tag": "operatto-android-v0.2.64",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.64/operatto-0.2.64.apk",
-  "sha256": "a728b714de8dfd998d6bdbe084f6b727b55f7dd51174056c67ede28fc0281c54",
-  "bytes": 123378352,
+  "versionName": "0.2.65",
+  "versionCode": 64,
+  "tag": "operatto-android-v0.2.65",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.65/operatto-0.2.65.apk",
+  "sha256": "9e6284e9bd1a312b3aedeee829bd4d2fefef1a9b353ce173f4171842f8fb9dfd",
+  "bytes": 123391600,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-30T07:13:15Z",
-  "notes": "Includes Workspace OS v0.2.62: NPU crash-loop protection, hard prompt token gate, 12x MCP schema compaction, RAM wait/pause governor, socket-hangup retry, and step checkpointing/resume."
+  "publishedAt": "2026-12-30T17:41:51Z",
+  "notes": "Includes Workspace OS v0.2.63: Session Inspector view + saved .md artifacts, terminal resume replay + /history, and general-purpose Auto/Chat/Plan/Task modes."
 }
