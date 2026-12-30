@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.62",
-  "versionCode": 61,
-  "tag": "operatto-android-v0.2.62",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.62/operatto-0.2.62.apk",
-  "sha256": "33b256846aec207b3f32c4565628c74373710b3dbaa6d7612229ffb172c6eae3",
-  "bytes": 123373084,
+  "versionName": "0.2.63",
+  "versionCode": 62,
+  "tag": "operatto-android-v0.2.63",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.63/operatto-0.2.63.apk",
+  "sha256": "f40feb1d961e2175fd22b58409cc4fb61ac8e80c369663203f6948dcc106a23c",
+  "bytes": 123373192,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-30T01:50:48Z",
-  "notes": "Includes Workspace OS v0.2.60: Antigravity-style live dotted-checkbox plan, collapsed tool/command view (Ctrl-O / /details), and synthesized final answer report."
+  "publishedAt": "2026-12-30T06:41:36Z",
+  "notes": "Includes Workspace OS v0.2.61: fix NPU npuSkip blacklisting & CPU fallback timeouts, RAM-safe NPU ctx cap, MCP-first planning, and automatic MCP OAuth token refresh/sync."
 }
