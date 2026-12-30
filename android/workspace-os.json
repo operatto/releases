@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.63",
-  "versionCode": 56,
-  "tag": "workspace-os-v0.2.63",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.63/workspace-os-0.2.63.apk",
-  "sha256": "83e942d14a72e1b8a62d605b08ce126c9af544ca2ed825e0bf3d4aff8d95b719",
-  "bytes": 123006428,
+  "versionName": "0.2.64",
+  "versionCode": 57,
+  "tag": "workspace-os-v0.2.64",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.64/workspace-os-0.2.64.apk",
+  "sha256": "6dab9354982f953e7cd004073bed555b007b7dd7cf1dcbd8950bb80543c1f95e",
+  "bytes": 123013168,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-30T17:19:59Z",
-  "notes": "Option C session visibility: full terminal resume replay (green checklist, report, artifacts, /history), saved .md run artifacts, dedicated Session Inspector view in Apps -> Local Agent (1-tap Open in Editor + collapsible trace), and general-purpose Auto/Chat/Plan/Task modes with cleaned / slash palette."
+  "publishedAt": "2026-12-30T19:27:32Z",
+  "notes": "Terminal UX improvements: styled Markdown/JSON/CSV/table pretty-printer in wos-agent (zero extra LLM tokens, narrow-screen card fallback, clean word-wrapping preserving clickable paths), fixed 1-tap Open on tapped terminal file paths, and removed duplicate Auto / overlapping model label in the agent status bar."
 }
