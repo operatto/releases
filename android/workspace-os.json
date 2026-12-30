@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.60",
-  "versionCode": 53,
-  "tag": "workspace-os-v0.2.60",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.60/workspace-os-0.2.60.apk",
-  "sha256": "50f751b51794bb3412954d7d488b172d6f302b8449c5e0213a538fb01d657fa8",
-  "bytes": 122987272,
+  "versionName": "0.2.61",
+  "versionCode": 54,
+  "tag": "workspace-os-v0.2.61",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.61/workspace-os-0.2.61.apk",
+  "sha256": "e628574d83295bd0f417de7f001f0e143ea85328c0a0d63ab7904842d503427a",
+  "bytes": 122988388,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-30T01:47:07Z",
-  "notes": "Antigravity-style live dotted-checkbox plan (◌ -> spinner -> green ✓), collapsed live tool/command view with Ctrl-O live toggle and /details inspector, zero spinner bleed, and synthesized final answer + clickable file paths after every task."
+  "publishedAt": "2026-12-30T06:38:35Z",
+  "notes": "Prevent permanent npuSkip blacklisting on transient LMKD/package-update disconnects (revive & retry NPU with RAM-safe ctx cap), MCP-first planning + lean context for live MCP queries, backend timeout diagnostics, and automatic MCP OAuth token refresh/sync across device harnesses."
 }
