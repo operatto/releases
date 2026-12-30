@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.61",
-  "versionCode": 54,
-  "tag": "workspace-os-v0.2.61",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.61/workspace-os-0.2.61.apk",
-  "sha256": "e628574d83295bd0f417de7f001f0e143ea85328c0a0d63ab7904842d503427a",
-  "bytes": 122988388,
+  "versionName": "0.2.62",
+  "versionCode": 55,
+  "tag": "workspace-os-v0.2.62",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.62/workspace-os-0.2.62.apk",
+  "sha256": "4514b7e405483bd2ac2ad3bd2212064cb58ff62229cbcd90f5ddfbc75fe1825e",
+  "bytes": 122991036,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-30T06:38:35Z",
-  "notes": "Prevent permanent npuSkip blacklisting on transient LMKD/package-update disconnects (revive & retry NPU with RAM-safe ctx cap), MCP-first planning + lean context for live MCP queries, backend timeout diagnostics, and automatic MCP OAuth token refresh/sync across device harnesses."
+  "publishedAt": "2026-12-30T07:10:30Z",
+  "notes": "Eliminate NPU SIGABRT & One UI crash-loop dialog: hard prompt token gate, disable slidingWindow on recurrent SSM models (Qwen 3.5/LFM2), NPU crash-loop circuit breaker, 12x MCP schema compaction (22KB -> ~1.5KB), RAM wait/pause governor, socket-hangup retry, and deterministic step checkpointing/resume."
 }
