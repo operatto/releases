@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.64",
-  "versionCode": 57,
-  "tag": "workspace-os-v0.2.64",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.64/workspace-os-0.2.64.apk",
-  "sha256": "6dab9354982f953e7cd004073bed555b007b7dd7cf1dcbd8950bb80543c1f95e",
-  "bytes": 123013168,
+  "versionName": "0.2.65",
+  "versionCode": 58,
+  "tag": "workspace-os-v0.2.65",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.65/workspace-os-0.2.65.apk",
+  "sha256": "e4db57205c285ee992025630f717bc5c9956d8523ce523cc6524868624b621d0",
+  "bytes": 123014160,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-30T19:27:32Z",
-  "notes": "Terminal UX improvements: styled Markdown/JSON/CSV/table pretty-printer in wos-agent (zero extra LLM tokens, narrow-screen card fallback, clean word-wrapping preserving clickable paths), fixed 1-tap Open on tapped terminal file paths, and removed duplicate Auto / overlapping model label in the agent status bar."
+  "publishedAt": "2026-12-30T20:12:24Z",
+  "notes": "Auto-resume wos-agent terminal sessions across Workspace OS restarts and APK updates (matches claude/agy/codex/opencode, tracking the exact active session ID including /new and /resume switches)."
 }
