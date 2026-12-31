@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.66",
-  "versionCode": 59,
-  "tag": "workspace-os-v0.2.66",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.66/workspace-os-0.2.66.apk",
-  "sha256": "80048f0d7830e14cbec2bbc3491182bd1a29d5259175795e7881313e5651febd",
-  "bytes": 123015620,
+  "versionName": "0.2.67",
+  "versionCode": 60,
+  "tag": "workspace-os-v0.2.67",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.67/workspace-os-0.2.67.apk",
+  "sha256": "c972c9137e9ffd983a942ecb5afa8f0f5b96be4cfa4fdde60d551c3f1e7180b9",
+  "bytes": 123018500,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-30T23:47:38Z",
-  "notes": "Improved info tooltips across Local LLM & Local Agent: portaled backdrop so tapping anywhere outside cleanly dismisses without triggering underlying labels/inputs, added top-right X close button, and wired Android Back / Escape to close only the tooltip."
+  "publishedAt": "2026-12-31T02:26:07Z",
+  "notes": "Local Agent UX cleanup: replaced inline Sessions and MCP lists on the main view with compact summary cards (total sessions count; active MCP count + warning badge for MCPs needing attention/re-auth) that open dedicated Sessions and MCP Tools subviews with all existing actions and clean Back navigation."
 }
