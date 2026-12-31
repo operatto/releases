@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.68",
-  "versionCode": 67,
-  "tag": "operatto-android-v0.2.68",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.68/operatto-0.2.68.apk",
-  "sha256": "ee9b057d947f248fa84f026ad0866720f9155f5c31b89ac01cf2dd8f7ddd3032",
-  "bytes": 123399944,
+  "versionName": "0.2.69",
+  "versionCode": 68,
+  "tag": "operatto-android-v0.2.69",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.69/operatto-0.2.69.apk",
+  "sha256": "948641a649c71633749c6a9c47706e7a5651a8308fdb85d37ca393840856793b",
+  "bytes": 123403540,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-30T23:50:30Z",
-  "notes": "Includes Workspace OS v0.2.66: portaled tooltips with outside-tap dismiss, top-right X close button, and Android Back support."
+  "publishedAt": "2026-12-31T02:29:12Z",
+  "notes": "Includes Workspace OS v0.2.67: compact Sessions & MCP Tools summary cards with dedicated subviews in Apps -> Local Agent."
 }
