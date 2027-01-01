@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.67",
-  "versionCode": 60,
-  "tag": "workspace-os-v0.2.67",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.67/workspace-os-0.2.67.apk",
-  "sha256": "c972c9137e9ffd983a942ecb5afa8f0f5b96be4cfa4fdde60d551c3f1e7180b9",
-  "bytes": 123018500,
+  "versionName": "0.2.68",
+  "versionCode": 61,
+  "tag": "workspace-os-v0.2.68",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.68/workspace-os-0.2.68.apk",
+  "sha256": "b4cb8f8b94d24a093b9e437ab4c14253895b56268b36c96ec962de5a2b741b98",
+  "bytes": 123026768,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2026-12-31T02:26:07Z",
-  "notes": "Local Agent UX cleanup: replaced inline Sessions and MCP lists on the main view with compact summary cards (total sessions count; active MCP count + warning badge for MCPs needing attention/re-auth) that open dedicated Sessions and MCP Tools subviews with all existing actions and clean Back navigation."
+  "publishedAt": "2027-01-01T02:43:44Z",
+  "notes": "Major wos-agent local-first harness breakthroughs (5-tier stress suite lifted from 58.8/100 1/5 pass to 88.0/100 4/5 at 100/100 on the same 4B NPU model): instant AST outline_file + auto-outlined mentioned files, dedicated write_file with HTML/JSX JSON recovery, canonical workspace path normalizer, literal-first + path-aware search_code, evidence-first Plan mode with 0-hallucination disk path linter, anti-false-positive verification + static bug checks + host-process safety guardrails, and KV-cache prefix reuse."
 }
