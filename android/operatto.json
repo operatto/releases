@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.70",
-  "versionCode": 69,
-  "tag": "operatto-android-v0.2.70",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.70/operatto-0.2.70.apk",
-  "sha256": "139958c43b7bdfd71d78f045443357bed937365c3871e57ef3cab60152c98deb",
-  "bytes": 123412584,
+  "versionName": "0.2.71",
+  "versionCode": 70,
+  "tag": "operatto-android-v0.2.71",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.71/operatto-0.2.71.apk",
+  "sha256": "bc271dcc7d0813e60b38ed4ae92fbc8b01aaa6e65da4328f450286188a12dc4e",
+  "bytes": 123417244,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2027-01-01T02:46:31Z",
-  "notes": "Includes Workspace OS v0.2.68: major wos-agent local-first harness breakthroughs (AST outlines, write_file HTML recovery, 0-hallucination Plan mode, static & host-safety guardrails, KV-cache reuse)."
+  "publishedAt": "2027-01-01T06:59:51Z",
+  "notes": "Includes Workspace OS v0.2.69: Phase 3 Contract-First TDD, Dual-Model Architect Cascade (plannerModel), and per-step read dedup in wos-agent & Local Agent Settings."
 }
