@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.69",
-  "versionCode": 68,
-  "tag": "operatto-android-v0.2.69",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.69/operatto-0.2.69.apk",
-  "sha256": "948641a649c71633749c6a9c47706e7a5651a8308fdb85d37ca393840856793b",
-  "bytes": 123403540,
+  "versionName": "0.2.70",
+  "versionCode": 69,
+  "tag": "operatto-android-v0.2.70",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.70/operatto-0.2.70.apk",
+  "sha256": "139958c43b7bdfd71d78f045443357bed937365c3871e57ef3cab60152c98deb",
+  "bytes": 123412584,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2026-12-31T02:29:12Z",
-  "notes": "Includes Workspace OS v0.2.67: compact Sessions & MCP Tools summary cards with dedicated subviews in Apps -> Local Agent."
+  "publishedAt": "2027-01-01T02:46:31Z",
+  "notes": "Includes Workspace OS v0.2.68: major wos-agent local-first harness breakthroughs (AST outlines, write_file HTML recovery, 0-hallucination Plan mode, static & host-safety guardrails, KV-cache reuse)."
 }
