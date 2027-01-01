@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.69",
-  "versionCode": 62,
-  "tag": "workspace-os-v0.2.69",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.69/workspace-os-0.2.69.apk",
-  "sha256": "38a684e3a8ed62ce821a175ea52107139a3c834132178e51f2d1373a154b40da",
-  "bytes": 123032008,
+  "versionName": "0.2.70",
+  "versionCode": 63,
+  "tag": "workspace-os-v0.2.70",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.70/workspace-os-0.2.70.apk",
+  "sha256": "5b65de90c7b762c2b048a44d8d30c5d339f883aebbcb3d4d240e4543ea02681e",
+  "bytes": 123104428,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2027-01-01T06:52:42Z",
-  "notes": "Phase 3 local agent upgrades: Contract-First TDD (tdd: auto/on/off + --tdd/--no-tdd, Red-Phase local verification & write-locked acceptance tests), Dual-Model On-Device Architect Cascade (plannerModel + --planner-model in CLI & Local Agent Settings, sequential swap with RAM governor), and per-step read_lines/outline_file dedup so fresh-context steps & repairs never get blinded."
+  "publishedAt": "2027-01-01T21:47:40Z",
+  "notes": "Native C/C++ wos-code & ptyhelper, empirical specialist router, Best-of-N verifier, test_snippet sandbox & 4B reasoning models"
 }
