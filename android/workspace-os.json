@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.68",
-  "versionCode": 61,
-  "tag": "workspace-os-v0.2.68",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.68/workspace-os-0.2.68.apk",
-  "sha256": "b4cb8f8b94d24a093b9e437ab4c14253895b56268b36c96ec962de5a2b741b98",
-  "bytes": 123026768,
+  "versionName": "0.2.69",
+  "versionCode": 62,
+  "tag": "workspace-os-v0.2.69",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.69/workspace-os-0.2.69.apk",
+  "sha256": "38a684e3a8ed62ce821a175ea52107139a3c834132178e51f2d1373a154b40da",
+  "bytes": 123032008,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2027-01-01T02:43:44Z",
-  "notes": "Major wos-agent local-first harness breakthroughs (5-tier stress suite lifted from 58.8/100 1/5 pass to 88.0/100 4/5 at 100/100 on the same 4B NPU model): instant AST outline_file + auto-outlined mentioned files, dedicated write_file with HTML/JSX JSON recovery, canonical workspace path normalizer, literal-first + path-aware search_code, evidence-first Plan mode with 0-hallucination disk path linter, anti-false-positive verification + static bug checks + host-process safety guardrails, and KV-cache prefix reuse."
+  "publishedAt": "2027-01-01T06:52:42Z",
+  "notes": "Phase 3 local agent upgrades: Contract-First TDD (tdd: auto/on/off + --tdd/--no-tdd, Red-Phase local verification & write-locked acceptance tests), Dual-Model On-Device Architect Cascade (plannerModel + --planner-model in CLI & Local Agent Settings, sequential swap with RAM governor), and per-step read_lines/outline_file dedup so fresh-context steps & repairs never get blinded."
 }
