@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.77",
-  "versionCode": 76,
-  "tag": "operatto-android-v0.2.77",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.77/operatto-0.2.77.apk",
-  "sha256": "1a9e3d254f069353847539219dca6d44ec63e515770556a6a1aab2ea5f37d17b",
-  "bytes": 123549796,
+  "versionName": "0.2.78",
+  "versionCode": 77,
+  "tag": "operatto-android-v0.2.78",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.78/operatto-0.2.78.apk",
+  "sha256": "33a0d2bb00d1514603d1d9dbec74ed361f166330f2775ebaf84afe42b5e2f300",
+  "bytes": 123563432,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2027-01-02T14:53:17Z",
-  "notes": "v0.2.77: Updated mobile-workspace to v0.2.75 with ab-frontier-hard A/B benchmark suite and optimized cloud fast-path (+13.3 to +55 pt lift, 2.16x faster on large files)."
+  "publishedAt": "2027-01-02T18:30:53Z",
+  "notes": "v0.2.78: Updated mobile-workspace to v0.2.76 with Real-World Automation & HITL Ops 6-scenario benchmark suite and operational CLI-tool harness fix."
 }
