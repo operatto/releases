@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.73",
-  "versionCode": 66,
-  "tag": "workspace-os-v0.2.73",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.73/workspace-os-0.2.73.apk",
-  "sha256": "bf880be0abc13a5e09cac924d82d06ba027515d592e585d615ecaf0bf2e0e75c",
-  "bytes": 123136884,
+  "versionName": "0.2.74",
+  "versionCode": 67,
+  "tag": "workspace-os-v0.2.74",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.74/workspace-os-0.2.74.apk",
+  "sha256": "09e0d50641b0bc0368fd1067defd6d8d2d956927e50e214f6c3d36a25740c4b1",
+  "bytes": 123158624,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2027-01-02T03:50:30Z",
-  "notes": "Model Benchmarks: clickable suite evidence, native Android BatteryManager energy/battery cost for local models, Cards/Table comparison view & shared agent routing"
+  "publishedAt": "2027-01-02T06:16:29Z",
+  "notes": "Frontier Validation Pack (Terminal-Bench, SWE Polyglot, AA-Briefcase, Public Standards, Controlled A/B Harness Lift +33.3 pts on 4B NPU), HF pack sync & Adaptive Cloud Fast-Path"
 }
