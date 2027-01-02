@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.75",
-  "versionCode": 68,
-  "tag": "workspace-os-v0.2.75",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.75/workspace-os-0.2.75.apk",
-  "sha256": "ae7ba526d30098448bdff6ea74a6d6e1ce176d9531fef17bca6a88b061ea793c",
-  "bytes": 123164080,
+  "versionName": "0.2.76",
+  "versionCode": 69,
+  "tag": "workspace-os-v0.2.76",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.76/workspace-os-0.2.76.apk",
+  "sha256": "ebc0fdbb8e921afc632a07c949aa477b44a39340fd0ce9d71b91ae5c1e1d9818",
+  "bytes": 123178540,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2027-01-02T14:49:33Z",
-  "notes": "v0.2.75: Added non-saturated ab-frontier-hard A/B benchmark (1,300L repo, 627L ANSI refactor, 2-phase HTTP KV service) and optimized cloud fast-path (untruncated goal, <=6 files, skip redundant post-test LLM calls): Qwen 4 35B-A3B 100/100 (+13.3 pts, 2.16x faster), DeepSeek V4.1 Flash +55 pts v2 lift (-39% runtime, -29% cost)."
+  "publishedAt": "2027-01-02T17:51:28Z",
+  "notes": "v0.2.76: Added Real-World Automation & HITL Ops benchmark suite (6 multi-turn tool-driven scenarios: Email triage/phishing/approval, Customer Support→Sales→Escalation, Mobile UI Design+Critique, System Arch ADR+GDPR Pivot, Market GTM Plan, Product Forensics+P0 Patch). Live verified: DeepSeek V4.1 Flash 6/6 PASS (97.5/100, $0.126), Qwen 4 35B-A3B 5/6 PASS (93.3/100, 6.1m, $0.023)."
 }
