@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.74",
-  "versionCode": 67,
-  "tag": "workspace-os-v0.2.74",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.74/workspace-os-0.2.74.apk",
-  "sha256": "09e0d50641b0bc0368fd1067defd6d8d2d956927e50e214f6c3d36a25740c4b1",
-  "bytes": 123158624,
+  "versionName": "0.2.75",
+  "versionCode": 68,
+  "tag": "workspace-os-v0.2.75",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.75/workspace-os-0.2.75.apk",
+  "sha256": "ae7ba526d30098448bdff6ea74a6d6e1ce176d9531fef17bca6a88b061ea793c",
+  "bytes": 123164080,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2027-01-02T06:16:29Z",
-  "notes": "Frontier Validation Pack (Terminal-Bench, SWE Polyglot, AA-Briefcase, Public Standards, Controlled A/B Harness Lift +33.3 pts on 4B NPU), HF pack sync & Adaptive Cloud Fast-Path"
+  "publishedAt": "2027-01-02T14:49:33Z",
+  "notes": "v0.2.75: Added non-saturated ab-frontier-hard A/B benchmark (1,300L repo, 627L ANSI refactor, 2-phase HTTP KV service) and optimized cloud fast-path (untruncated goal, <=6 files, skip redundant post-test LLM calls): Qwen 4 35B-A3B 100/100 (+13.3 pts, 2.16x faster), DeepSeek V4.1 Flash +55 pts v2 lift (-39% runtime, -29% cost)."
 }
