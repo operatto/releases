@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.71",
-  "versionCode": 64,
-  "tag": "workspace-os-v0.2.71",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.71/workspace-os-0.2.71.apk",
-  "sha256": "c4ec4458424021607115fc10d49133c2097229f28c1038aa52c5b1fbde09591e",
-  "bytes": 123117432,
+  "versionName": "0.2.72",
+  "versionCode": 65,
+  "tag": "workspace-os-v0.2.72",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.72/workspace-os-0.2.72.apk",
+  "sha256": "b1925dcbb44b1d73a2b8f55e8c900c42132558dc0be54c93801f8b76580149f3",
+  "bytes": 123119404,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2027-01-02T01:56:14Z",
-  "notes": "Local Agent Providers (Local LLM + OpenRouter), cloud-adaptive harness (5/5 = 96.6/100 on DeepSeek V4.1 Flash for bash.045), slice_symbol & live cost meter"
+  "publishedAt": "2027-01-02T02:33:36Z",
+  "notes": "OpenRouter Model Benchmarks: live 3-stage cloud runner, cost/throughput UI & 6 live-measured open-weight baselines"
 }
