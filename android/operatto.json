@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.73",
-  "versionCode": 72,
-  "tag": "operatto-android-v0.2.73",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.73/operatto-0.2.73.apk",
-  "sha256": "7a5cee130480748e3bb01fe255daec69c7101017affb79d6a1d781178a848efe",
-  "bytes": 123503540,
+  "versionName": "0.2.74",
+  "versionCode": 73,
+  "tag": "operatto-android-v0.2.74",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.74/operatto-0.2.74.apk",
+  "sha256": "16c5fdecdf8f0e3d66b33880a3796da345cbc5e6b0e990119409abe47b871882",
+  "bytes": 123505692,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2027-01-02T01:59:20Z",
-  "notes": "Workspace OS v0.2.71: Local Agent Providers (Local LLM + OpenRouter), cloud-adaptive harness, slice_symbol & cost meter"
+  "publishedAt": "2027-01-02T02:37:14Z",
+  "notes": "Workspace OS v0.2.72: OpenRouter Model Benchmarks & 6 live-measured open-weight baselines"
 }
