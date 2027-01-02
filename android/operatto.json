@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.75",
-  "versionCode": 74,
-  "tag": "operatto-android-v0.2.75",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.75/operatto-0.2.75.apk",
-  "sha256": "04c2031d189b00c504d27a9f2cf6d3c8bcd99e5d1fc662e4644aeac812d5f43c",
-  "bytes": 123522416,
+  "versionName": "0.2.76",
+  "versionCode": 75,
+  "tag": "operatto-android-v0.2.76",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.76/operatto-0.2.76.apk",
+  "sha256": "3d0dacc3afdbfb38a98dfd99470c2ab77c86a57b34da27ce878f10efcab8fe5c",
+  "bytes": 123544248,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2027-01-02T03:53:46Z",
-  "notes": "Workspace OS v0.2.73: Model Benchmarks evidence inspector, battery/energy cost & Table view"
+  "publishedAt": "2027-01-02T06:21:31Z",
+  "notes": "Workspace OS v0.2.74: Frontier Validation Pack, A/B Harness Lift proof & Adaptive Cloud Fast-Path"
 }
