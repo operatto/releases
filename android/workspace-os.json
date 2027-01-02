@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.72",
-  "versionCode": 65,
-  "tag": "workspace-os-v0.2.72",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.72/workspace-os-0.2.72.apk",
-  "sha256": "b1925dcbb44b1d73a2b8f55e8c900c42132558dc0be54c93801f8b76580149f3",
-  "bytes": 123119404,
+  "versionName": "0.2.73",
+  "versionCode": 66,
+  "tag": "workspace-os-v0.2.73",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.73/workspace-os-0.2.73.apk",
+  "sha256": "bf880be0abc13a5e09cac924d82d06ba027515d592e585d615ecaf0bf2e0e75c",
+  "bytes": 123136884,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2027-01-02T02:33:36Z",
-  "notes": "OpenRouter Model Benchmarks: live 3-stage cloud runner, cost/throughput UI & 6 live-measured open-weight baselines"
+  "publishedAt": "2027-01-02T03:50:30Z",
+  "notes": "Model Benchmarks: clickable suite evidence, native Android BatteryManager energy/battery cost for local models, Cards/Table comparison view & shared agent routing"
 }
