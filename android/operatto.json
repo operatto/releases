@@ -1,13 +1,13 @@
 {
   "app": "operatto",
   "applicationId": "ai.operatto.mobile",
-  "versionName": "0.2.76",
-  "versionCode": 75,
-  "tag": "operatto-android-v0.2.76",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.76/operatto-0.2.76.apk",
-  "sha256": "3d0dacc3afdbfb38a98dfd99470c2ab77c86a57b34da27ce878f10efcab8fe5c",
-  "bytes": 123544248,
+  "versionName": "0.2.77",
+  "versionCode": 76,
+  "tag": "operatto-android-v0.2.77",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/operatto-android-v0.2.77/operatto-0.2.77.apk",
+  "sha256": "1a9e3d254f069353847539219dca6d44ec63e515770556a6a1aab2ea5f37d17b",
+  "bytes": 123549796,
   "certSha1": "d3652fd5ff40cf0840f7ed798571438b44d2700b",
-  "publishedAt": "2027-01-02T06:21:31Z",
-  "notes": "Workspace OS v0.2.74: Frontier Validation Pack, A/B Harness Lift proof & Adaptive Cloud Fast-Path"
+  "publishedAt": "2027-01-02T14:53:17Z",
+  "notes": "v0.2.77: Updated mobile-workspace to v0.2.75 with ab-frontier-hard A/B benchmark suite and optimized cloud fast-path (+13.3 to +55 pt lift, 2.16x faster on large files)."
 }
