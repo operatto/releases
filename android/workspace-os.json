@@ -1,13 +1,13 @@
 {
   "app": "workspace-os",
   "applicationId": "dev.workspaceos",
-  "versionName": "0.2.70",
-  "versionCode": 63,
-  "tag": "workspace-os-v0.2.70",
-  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.70/workspace-os-0.2.70.apk",
-  "sha256": "5b65de90c7b762c2b048a44d8d30c5d339f883aebbcb3d4d240e4543ea02681e",
-  "bytes": 123104428,
+  "versionName": "0.2.71",
+  "versionCode": 64,
+  "tag": "workspace-os-v0.2.71",
+  "apkUrl": "https://github.com/operatto/releases/releases/download/workspace-os-v0.2.71/workspace-os-0.2.71.apk",
+  "sha256": "c4ec4458424021607115fc10d49133c2097229f28c1038aa52c5b1fbde09591e",
+  "bytes": 123117432,
   "certSha1": "d7f26e2b8c043b6eeb99c26a864fef951b9235cf",
-  "publishedAt": "2027-01-01T21:47:40Z",
-  "notes": "Native C/C++ wos-code & ptyhelper, empirical specialist router, Best-of-N verifier, test_snippet sandbox & 4B reasoning models"
+  "publishedAt": "2027-01-02T01:56:14Z",
+  "notes": "Local Agent Providers (Local LLM + OpenRouter), cloud-adaptive harness (5/5 = 96.6/100 on DeepSeek V4.1 Flash for bash.045), slice_symbol & live cost meter"
 }
